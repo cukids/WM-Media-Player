@@ -1,0 +1,103 @@
+workflows:
+  wm-ios-test:
+    name: WM Media Player iPhone Test IPA
+    instance_type: mac_mini_m2
+    max_build_duration: 90
+    environment:
+      groups:
+        - wm-subtitles
+      xcode: "26.4"
+    scripts:
+      - name: Unpack iOS project
+        script: |
+          set -euo pipefail
+          ZIP_FILE=$(python3 - << 'EOF'
+          import glob, subprocess, sys
+          candidates = sorted(glob.glob("WM_Media_Player_iOS_*.zip")) or sorted(glob.glob("*.zip"))
+          if not candidates:
+              sys.exit(0)
+          def commit_ts(path):
+              out = subprocess.check_output(["git", "log", "-1", "--format=%ct", "--", path]).decode().strip()
+              return int(out) if out.isdigit() else 0
+          print(max(candidates, key=commit_ts))
+          EOF
+          )
+          if [[ -z "$ZIP_FILE" ]]; then
+            echo "ERROR: No .zip file found in $(pwd):"
+            ls -la
+            exit 1
+          fi
+          echo "Unpacking: $ZIP_FILE"
+          rm -rf ios
+          unzip -q -o "$ZIP_FILE" -d ios
+      - name: Prepare Xcode workspace
+        script: bash ios/scripts/prepare-xcode.sh
+      - name: Run iPhone regression tests
+        script: |
+          set -euo pipefail
+          if ! bash ios/scripts/test-simulator.sh; then
+            if [[ -d ios/results/WM.xcresult ]]; then
+              ditto -c -k --keepParent ios/results/WM.xcresult ios/results/WM-tests.zip
+            fi
+            exit 1
+          fi
+          echo "WM_TESTED_CHECKOUT=$CM_BUILD_DIR/ios" >> "$CM_ENV"
+      - name: Build and verify unsigned device IPA
+        script: bash ios/scripts/build-ipa.sh unsigned
+    artifacts:
+      - ios/dist/*.ipa
+      - ios/results/WM-tests.zip
+
+  wm-ios-release:
+    name: WM Media Player App Store / TestFlight
+    instance_type: mac_mini_m2
+    max_build_duration: 90
+    integrations:
+      app_store_connect: codemagic
+    environment:
+      groups:
+        - wm-subtitles
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.appsonlab.wmmediaplayer
+      xcode: "26.4"
+    scripts:
+      - name: Unpack iOS project
+        script: |
+          set -euo pipefail
+          ZIP_FILE=$(python3 - << 'EOF'
+          import glob, subprocess, sys
+          candidates = sorted(glob.glob("WM_Media_Player_iOS_*.zip")) or sorted(glob.glob("*.zip"))
+          if not candidates:
+              sys.exit(0)
+          def commit_ts(path):
+              out = subprocess.check_output(["git", "log", "-1", "--format=%ct", "--", path]).decode().strip()
+              return int(out) if out.isdigit() else 0
+          print(max(candidates, key=commit_ts))
+          EOF
+          )
+          if [[ -z "$ZIP_FILE" ]]; then
+            echo "ERROR: No .zip file found in $(pwd):"
+            ls -la
+            exit 1
+          fi
+          echo "Unpacking: $ZIP_FILE"
+          rm -rf ios
+          unzip -q -o "$ZIP_FILE" -d ios
+      - name: Prepare Xcode workspace
+        script: bash ios/scripts/prepare-xcode.sh
+      - name: Set up code signing settings on Xcode project
+        script: xcode-project use-profiles --project ios/WMMediaPlayer.xcodeproj
+      - name: Build signed IPA for App Store
+        script: |
+          xcode-project build-ipa \
+            --workspace ios/WMMediaPlayer.xcworkspace \
+            --scheme WMMediaPlayer \
+            --archive-flags="-clonedSourcePackagesDirPath $CM_BUILD_DIR/ios/.spm -disableAutomaticPackageResolution"
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
+        submit_to_app_store: false
