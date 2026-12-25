@@ -8,6 +8,12 @@
 > Google Play Store release is currently in review.  
 > Korean documentation: [README_KO.md](README_KO.md)
 
+## Screenshots
+
+| Home | HDMI / Dolby Atmos | Settings | Themes |
+| :---: | :---: | :---: | :---: |
+| ![Home](docs/images/01_home_en.png) | ![HDMI & Dolby Atmos](docs/images/02_hdmi_atmos_en.png) | ![Settings](docs/images/03_settings_en.png) | ![Themes](docs/images/04_themes_en.png) |
+
 ## Features & Highlights
 - **Local & Personal NAS Playback**: Play local folders alongside SMB2/3, UPnP/DLNA, FTP/FTPS, SFTP, WebDAV/S, and direct stream URLs with automatic Wi-Fi discovery. Original filenames are preserved.
 - **Media3 ExoPlayer Engine**: H.264, HEVC (H.265), VP9, and AV1 playback with selectable HW/SW decoders per codec.
