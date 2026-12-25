@@ -1,5 +1,10 @@
 # wm media player (Android) — 릴리즈 노트
 
+## v1.9.65 (2026-12-25) — `versionCode = 85`
+- **로컬 진단 로그 및 선택형 자체 서버 텔레메트리 추가 (`AppDiagnostics.kt`, `NasAndSettingsScreens.kt`, `PlayerScreen.kt`, `MainActivity.kt`)**:
+  - Firebase 없이 앱 내부 순환 파일(`app_diagnostics.log`)에 앱 실행·재생 시작·재생 오류·코덱/HDR 감지·NAS 접속 오류 코드를 항상 기록하며, **설정 > 정보 > 진단 로그 보기 / 개발자에게 로그 보내기**로 바로 확인·공유할 수 있습니다.
+  - **설정 > 정보 > 익명 오류·진단 로그 서버 전송** 토글이 켜져 있을 때만 `https://watchmong.com/api_telemetry.php`(POST, `X-Api-Key`)로 최대 200건 / 256KB 미만 배치 전송을 수행합니다. 파일 제목, 폴더 경로, 서버 주소, 계정, 내부 IP는 수집·전송에서 원천 차단했습니다.
+
 ## v1.9.64 (2026-12-24) — `versionCode = 84`
 - **OpenSubtitles 자막 검색 정확도 및 최신작 매칭 대폭 개선 (`OpenSubtitlesApi.kt`, `OpenSubtitlesDto.kt`, `OpenSubtitlesRepository.kt`, `PlayerScreen.kt`)**:
   - OpenSubtitles `GET /features` API로 입력 제목과 정확히 일치하는 작품(예: `The Weight (2026)`)의 `tmdb_id` / `imdb_id` / `feature_id`를 우선 조회해 최신작 자막이 구작 인기 자막에 밀리지 않도록 개선했습니다.

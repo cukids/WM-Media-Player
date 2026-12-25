@@ -18,6 +18,8 @@ import com.appsonlab.watchmongplayer.domain.model.BufferProfile
 import com.appsonlab.watchmongplayer.domain.model.AppThemeMode
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.ui.platform.LocalContext
+import kotlinx.coroutines.launch
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -640,6 +642,7 @@ fun SettingsScreen(
             when (activeCategory) {
                 "about" -> {
                     item { AppInformationPanel(state.playbackLabs.moments) }
+                    item { DiagnosticsSettingsCard(state, viewModel) }
                     item { MediaFormatFooter() }
                 }
 
@@ -1039,3 +1042,144 @@ internal fun SettingToggleRow(label: String, checked: Boolean, onChange: (Boolea
 }
 
 
+
+
+@Composable
+private fun DiagnosticsSettingsCard(
+    state: WatchmongUiState,
+    viewModel: WatchmongViewModel
+) {
+    val context = LocalContext.current
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
+    var showLogDialog by remember { mutableStateOf(false) }
+    var logText by remember { mutableStateOf("") }
+    var flushMessage by remember { mutableStateOf<String?>(null) }
+    var isFlushing by remember { mutableStateOf(false) }
+    val pendingCount = remember(showLogDialog, flushMessage, state.playbackLabs.telemetryEnabled) {
+        com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.pendingQueueCount()
+    }
+
+    SettingsCard("진단 로그 및 오류 보고") {
+        Text(
+            text = "재생 오류, 코덱·HDR 감지, NAS 접속 오류 코드를 기기 내부에 항상 기록합니다. 파일 제목, 폴더 경로, 서버 주소, 계정, 내부 IP는 기록하거나 전송하지 않습니다.",
+            color = WmMuted,
+            fontSize = 12.sp
+        )
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            OutlinedButton(
+                onClick = {
+                    logText = com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.readLocalLog()
+                    showLogDialog = true
+                },
+                modifier = Modifier.weight(1f),
+                shape = RoundedCornerShape(8.dp)
+            ) {
+                Text("진단 로그 보기", color = WmInk, fontSize = 12.sp)
+            }
+            Button(
+                onClick = {
+                    val report = com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.buildShareableReport()
+                    val shareIntent = android.content.Intent(android.content.Intent.ACTION_SEND).apply {
+                        type = "text/plain"
+                        putExtra(android.content.Intent.EXTRA_SUBJECT, "WM Media Player v${BuildConfig.VERSION_NAME} 진단 로그")
+                        putExtra(android.content.Intent.EXTRA_TEXT, report)
+                    }
+                    runCatching {
+                        context.startActivity(android.content.Intent.createChooser(shareIntent, "개발자에게 로그 보내기"))
+                    }
+                },
+                modifier = Modifier.weight(1f),
+                colors = ButtonDefaults.buttonColors(containerColor = WmAccent),
+                shape = RoundedCornerShape(8.dp)
+            ) {
+                Text("개발자에게 로그 보내기", fontSize = 12.sp)
+            }
+        }
+        HorizontalDivider(color = WmLine)
+        SettingToggleRow(
+            label = "익명 오류·진단 로그 서버 전송",
+            checked = state.playbackLabs.telemetryEnabled,
+            onChange = { enabled ->
+                viewModel.updatePlaybackLabs { it.copy(telemetryEnabled = enabled) }
+                com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.setTelemetryEnabled(enabled)
+            }
+        )
+        Text(
+            text = "켜면 재생 오류, 코덱·HDR 감지, NAS 접속 오류 코드만 watchmong.com으로 익명 전송합니다.",
+            color = WmMuted,
+            fontSize = 11.5.sp
+        )
+        if (state.playbackLabs.telemetryEnabled) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                val last = com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.lastSendStatus()
+                val statusStr = flushMessage ?: if (last.isNotBlank()) "대기 ${pendingCount}건 · $last" else "대기 ${pendingCount}건"
+                Text(statusStr, color = WmMuted, fontSize = 11.5.sp, modifier = Modifier.weight(1f))
+                OutlinedButton(
+                    enabled = !isFlushing,
+                    onClick = {
+                        isFlushing = true
+                        flushMessage = "전송 중..."
+                        scope.launch {
+                            val res = com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.flushNow(force = true)
+                            flushMessage = res.message
+                            isFlushing = false
+                        }
+                    },
+                    shape = RoundedCornerShape(8.dp)
+                ) {
+                    Text(if (isFlushing) "전송 중" else "지금 전송", color = WmAccent, fontSize = 11.5.sp)
+                }
+            }
+        }
+    }
+
+    if (showLogDialog) {
+        AlertDialog(
+            onDismissRequest = { showLogDialog = false },
+            title = { Text("진단 로그 (로컬)", fontWeight = FontWeight.Black, fontSize = 16.sp) },
+            text = {
+                androidx.compose.foundation.layout.Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .heightIn(min = 160.dp, max = 380.dp)
+                        .verticalScroll(rememberScrollState())
+                ) {
+                    Text(
+                        text = logText.ifBlank { "진단 로그가 아직 없습니다." },
+                        color = WmInk,
+                        fontSize = 11.sp,
+                        lineHeight = 15.sp
+                    )
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = { showLogDialog = false }) {
+                    Text("닫기", color = WmAccent, fontWeight = FontWeight.Bold)
+                }
+            },
+            dismissButton = {
+                Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                    TextButton(onClick = {
+                        com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.clearLocalLog()
+                        logText = "진단 로그를 비웠습니다."
+                    }) {
+                        Text("비우기", color = WmMuted)
+                    }
+                    TextButton(onClick = {
+                        val cm = context.getSystemService(android.content.Context.CLIPBOARD_SERVICE) as? android.content.ClipboardManager
+                        cm?.setPrimaryClip(android.content.ClipData.newPlainText("WM Diagnostic Log", com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.buildShareableReport()))
+                    }) {
+                        Text("복사", color = WmInk)
+                    }
+                }
+            }
+        )
+    }
+}

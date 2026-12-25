@@ -83,6 +83,7 @@ class SmbDataSource(
             return bytesRemaining
         } catch (e: Exception) {
             closeQuietly()
+            com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.recordNetworkError("smb", "stream", e)
             throw IOException("SMB 스트리밍 실패: ${e.message}", e)
         }
     }
@@ -155,6 +156,7 @@ class FtpDataSource(
             return C.LENGTH_UNSET.toLong()
         } catch (e: Exception) {
             closeQuietly()
+            com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.recordNetworkError("ftp", "stream", e)
             throw IOException("FTP 스트리밍 실패: ${e.message}", e)
         }
     }
@@ -214,6 +216,7 @@ class SftpDataSource(
             return if (total > 0L) (total - dataSpec.position).coerceAtLeast(0L) else C.LENGTH_UNSET.toLong()
         } catch (e: Exception) {
             closeQuietly()
+            com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.recordNetworkError("sftp", "stream", e)
             throw IOException("SFTP 스트리밍 실패: ${e.message}", e)
         }
     }

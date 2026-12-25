@@ -128,6 +128,7 @@ class MainActivity : ComponentActivity() {
         if (savedInstanceState?.getBoolean("pending_external_media") ?: (intent.flags and Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY == 0)) {
             externalRequest = intent.takeIf { it.isExternalMediaRequest() }
         }
+        com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.init(applicationContext)
         WatchmongFeedRefreshJob.schedule(this)
         setContent {
             WatchmongRoot(externalRequest, onHandled = { if (externalRequest === it) externalRequest = null })
@@ -153,6 +154,9 @@ private fun WatchmongRoot(
     viewModel: WatchmongViewModel = viewModel()
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
+    LaunchedEffect(state.playbackLabs.telemetryEnabled) {
+        com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.setTelemetryEnabled(state.playbackLabs.telemetryEnabled)
+    }
     LifecycleEventEffect(Lifecycle.Event.ON_START) { viewModel.refreshWatchmongFeedIfNeeded() }
     WatchmongPlayerTheme(themeMode = state.themeMode, liquidGlass = state.playbackLabs.liquidGlass, artworkEpoch = state.artworkEpoch) {
         WatchmongAppContent(viewModel, state, externalRequest, onHandled)

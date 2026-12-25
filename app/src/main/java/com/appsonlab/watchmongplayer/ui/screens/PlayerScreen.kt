@@ -333,6 +333,17 @@ fun PlayerScreen(
                             upscaleFailed = true
                             return
                         }
+                        val errRes = videoFormat?.takeIf { it.width > 0 && it.height > 0 }?.let { "${it.width}x${it.height}" }
+                        val errHdr = telemetryHdrToken(videoFormat)
+                        val errSource = telemetrySourceToken(media.uri)
+                        com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.recordPlaybackError(
+                            errorCode = error.errorCodeName.lowercase(),
+                            videoCodec = telemetryCodecToken(videoFormat?.sampleMimeType),
+                            audioCodec = telemetryCodecToken(audioFormat?.sampleMimeType),
+                            resolution = errRes,
+                            hdr = errHdr,
+                            sourceType = errSource
+                        )
                         playbackError = appText(R.string.ui_playback_error, error.localizedMessage?.let(::localizedStatus) ?: error.errorCodeName)
                     }
 
@@ -464,6 +475,38 @@ fun PlayerScreen(
     }
     val resolution = videoFormat?.let { format ->
         if (format.width > 0 && format.height > 0) "${format.width}×${format.height}" else null
+    }
+    LaunchedEffect(media.id, firstFrameReady) {
+        if (firstFrameReady) {
+            com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.recordPlaybackStart(
+                sourceType = telemetrySourceToken(media.uri),
+                aiUpscaler = useAiUpscaler
+            )
+        }
+    }
+    LaunchedEffect(media.id, videoFormat?.sampleMimeType, audioFormat?.sampleMimeType, videoFormat?.width, videoFormat?.height) {
+        val vf = videoFormat
+        val af = audioFormat
+        if (vf != null || af != null) {
+            val resToken = vf?.takeIf { it.width > 0 && it.height > 0 }?.let { "${it.width}x${it.height}" }
+            val vCodec = telemetryCodecToken(vf?.sampleMimeType)
+            val aCodec = telemetryCodecToken(af?.sampleMimeType)
+            val hdrToken = telemetryHdrToken(vf)
+            com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.recordCodecDetect(
+                videoCodec = vCodec,
+                audioCodec = aCodec,
+                resolution = resToken,
+                hdr = hdrToken
+            )
+            if (hdrToken != null && hdrToken != "sdr") {
+                com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.recordHdrDetect(
+                    hdr = hdrToken,
+                    displaySupported = hdrOnDisplay,
+                    videoCodec = vCodec,
+                    resolution = resToken
+                )
+            }
+        }
     }
     val frameRate = videoFormat?.frameRate?.takeIf { it > 0f }?.let { "${it.roundToInt()} fps" }
     val bitrate = videoFormat?.averageBitrate?.takeIf { it > 0 }?.let {
@@ -1357,5 +1400,61 @@ private fun SubRow(track: SubtitleTrack, busy: Boolean, label: String, onClick: 
         OutlinedButton(onClick = onClick, enabled = !busy && !track.isApplied, shape = RoundedCornerShape(7.dp)) {
             Text(label, color = if (track.isApplied) Color(0xFF7FE0AC) else WmInk, fontSize = 12.sp)
         }
+    }
+}
+
+
+@OptIn(UnstableApi::class)
+private fun telemetryCodecToken(mimeType: String?): String? {
+    val m = mimeType?.lowercase() ?: return null
+    return when {
+        m == MimeTypes.VIDEO_H265 -> "hevc"
+        m == MimeTypes.VIDEO_H264 -> "h264"
+        m == MimeTypes.VIDEO_AV1 -> "av1"
+        m == MimeTypes.VIDEO_VP9 -> "vp9"
+        m == MimeTypes.VIDEO_VP8 -> "vp8"
+        m == MimeTypes.VIDEO_DOLBY_VISION -> "dolby_vision"
+        m == MimeTypes.VIDEO_MPEG2 -> "mpeg2"
+        m == MimeTypes.VIDEO_MP4V -> "mpeg4"
+        m == MimeTypes.AUDIO_E_AC3_JOC -> "dolby_atmos"
+        m == MimeTypes.AUDIO_E_AC3 -> "eac3"
+        m == MimeTypes.AUDIO_AC3 -> "ac3"
+        m == MimeTypes.AUDIO_TRUEHD -> "truehd"
+        m == MimeTypes.AUDIO_DTS_HD -> "dts_hd"
+        m == MimeTypes.AUDIO_DTS -> "dts"
+        m == MimeTypes.AUDIO_AAC -> "aac"
+        m == MimeTypes.AUDIO_FLAC -> "flac"
+        m == MimeTypes.AUDIO_OPUS -> "opus"
+        m == MimeTypes.AUDIO_MPEG -> "mp3"
+        else -> m.substringAfter('/').take(24)
+    }
+}
+
+@OptIn(UnstableApi::class)
+private fun telemetryHdrToken(format: Format?): String? {
+    if (format == null) return null
+    val mime = format.sampleMimeType?.lowercase().orEmpty()
+    val codecs = format.codecs?.lowercase().orEmpty()
+    val transfer = format.colorInfo?.colorTransfer
+    return when {
+        mime == MimeTypes.VIDEO_DOLBY_VISION || codecs.startsWith("dvhe") || codecs.startsWith("dvh1") -> "dolby_vision"
+        codecs.contains("hdr10+") || codecs.contains("2094") -> "hdr10_plus"
+        transfer == C.COLOR_TRANSFER_ST2084 -> "hdr10"
+        transfer == C.COLOR_TRANSFER_HLG -> "hlg"
+        else -> "sdr"
+    }
+}
+
+private fun telemetrySourceToken(uri: String): String {
+    val lower = uri.lowercase()
+    return when {
+        lower.startsWith("smb://") -> "smb"
+        lower.startsWith("ftps://") -> "ftps"
+        lower.startsWith("ftp://") -> "ftp"
+        lower.startsWith("sftp://") -> "sftp"
+        lower.startsWith("webdavs://") -> "webdavs"
+        lower.startsWith("webdav://") -> "webdav"
+        lower.startsWith("http://") || lower.startsWith("https://") -> "http"
+        else -> "local"
     }
 }

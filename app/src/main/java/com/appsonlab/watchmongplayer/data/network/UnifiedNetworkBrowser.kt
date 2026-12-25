@@ -514,6 +514,7 @@ class UnifiedNetworkBrowser {
                 }
             }
         } catch (e: Exception) {
+            com.appsonlab.watchmongplayer.data.telemetry.AppDiagnostics.recordNetworkError(source.protocol.name, "browse", e)
             val msg = e.message.orEmpty()
             val hint = when {
                 msg.contains("STATUS_BAD_NETWORK_NAME", true) -> "공유 폴더 '$shareName'을(를) 찾을 수 없습니다. '서버 편집'에서 정확한 공유 폴더명을 입력해 주세요."

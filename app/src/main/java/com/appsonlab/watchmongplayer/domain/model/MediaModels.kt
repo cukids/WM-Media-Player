@@ -14,7 +14,8 @@ data class PlaybackLabSettings(
     val moments: Boolean = false,
     val ambientMode: Boolean = false,
     val aiUpscaler: Boolean = false,
-    val aiUpscalerStrength: Int = 1
+    val aiUpscalerStrength: Int = 1,
+    val telemetryEnabled: Boolean = false
 )
 
 @Serializable

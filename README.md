@@ -1,10 +1,10 @@
-# WM Media Player (Android) — v1.9.64
+# WM Media Player (Android) — v1.9.65
 
 ### https://watchmong.com/
 
 **appsonlab (`© 2026 appsonlab`)** — Lightweight native Kotlin + Jetpack Compose + Media3 ExoPlayer media player for Android phones, tablets, and foldables. Free & ad-free.
 
-> **Download APK:** [WM Media Player v1.9.64 (Releases)](https://github.com/cukids/WM-Media-Player/releases/tag/v1.9.64)  
+> **Download APK:** [WM Media Player v1.9.65 (Releases)](https://github.com/cukids/WM-Media-Player/releases/tag/v1.9.65)  
 > Google Play Store release is currently in review.  
 > Korean documentation: [README_KO.md](README_KO.md)
 
@@ -23,7 +23,7 @@
 - **OpenSubtitles Integration**: Auto-load local/network subtitles or search Korean, English, or all languages online with live size, color, background opacity, and sync controls.
 - **Library & UI**: Director & cast profile cards, Dark / Light / Liquid Glass UI, and Korean / English language switching.
 
-## What's New in v1.9.64
+## What's New in v1.9.65
 - Added real-time GPU **AI Video Upscaler** (Standard / Strong 4K AI) in Video Settings
 - Improved OpenSubtitles search accuracy (latest release priority, translated subtitles, full language list, automatic English fallback)
 - Added director & cast profile cards and person detail views in Library

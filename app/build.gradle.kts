@@ -44,8 +44,8 @@ android {
         applicationId = "com.appsonlab.watchmongplayer"
         minSdk = 26
         targetSdk = 36
-        versionCode = 84
-        versionName = "1.9.64"
+        versionCode = 85
+        versionName = "1.9.65"
 
         buildConfigField("boolean", "PLAY_RELEASE", "false")
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -55,7 +55,7 @@ android {
             "OPENSUBTITLES_API_KEY",
             "\"$openSubtitlesApiKey\""
         )
-        buildConfigField("String", "OPENSUBTITLES_USER_AGENT", "\"WatchmongPlayer v1.9.64\"")
+        buildConfigField("String", "OPENSUBTITLES_USER_AGENT", "\"WatchmongPlayer v1.9.65\"")
         buildConfigField("String", "WATCHMONG_BASE_URL", "\"https://watchmong.com\"")
         buildConfigField("String", "WATCHMONG_PLAYER_API_KEY", "\"$watchmongPlayerApiKey\"")
     }
