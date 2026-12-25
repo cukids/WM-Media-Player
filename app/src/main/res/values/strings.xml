@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WM Media Player</string>
+    <string name="app_tagline">내 영상, 내 라이브러리</string>
+    <string name="app_credit">© 2026 appsonlab</string>
+</resources>

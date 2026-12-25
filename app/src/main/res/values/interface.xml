@@ -1,0 +1,816 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="ui_enable_moments_in_settings_labs_then_open_this" formatted="false">"설정 → 실험실에서 모먼트를 켠 뒤 다시 열어 주세요."</string>
+  <string name="ui_share_a_video_an_audio_file_or_a" formatted="false">"동영상·오디오 파일 또는 영상 주소를 공유해 주세요."</string>
+  <string name="ui_check_that_the_file_name_and_size_match" formatted="false">"파일 이름과 크기가 원본과 일치하는지 확인해 주세요."</string>
+  <string name="ui_home" formatted="false">"홈"</string>
+  <string name="ui_library" formatted="false">"라이브러리"</string>
+  <string name="ui_network" formatted="false">"네트워크"</string>
+  <string name="ui_playlist" formatted="false">"재생목록"</string>
+  <string name="ui_settings" formatted="false">"설정"</string>
+  <string name="ui_ftps_secure_ftp" formatted="false">"FTPS (보안 FTP)"</string>
+  <string name="ui_stream_url" formatted="false">"직접 URL 스트림"</string>
+  <string name="ui_automatic_smb2_3" formatted="false">"자동 (SMB2/3)"</string>
+  <string name="ui_low_15_seconds" formatted="false">"낮음 (15초)"</string>
+  <string name="ui_medium_30_seconds" formatted="false">"보통 (30초)"</string>
+  <string name="ui_high_60_seconds" formatted="false">"높음 (60초)"</string>
+  <string name="ui_movie" formatted="false">"영화"</string>
+  <string name="ui_dark" formatted="false">"다크모드"</string>
+  <string name="ui_light" formatted="false">"화이트모드"</string>
+  <string name="ui_cinema_dark" formatted="false">"시네마 다크"</string>
+  <string name="ui_poster_gallery" formatted="false">"포스터 갤러리"</string>
+  <string name="ui_light_airy" formatted="false">"라이트 에어리"</string>
+  <string name="ui_minimal_list" formatted="false">"미니멀 리스트"</string>
+  <string name="ui_christmas" formatted="false">"크리스마스"</string>
+  <string name="ui_liquid_glass" formatted="false">"리퀴드 글래스"</string>
+  <string name="ui_midnight_navy" formatted="false">"미드나잇 네이비"</string>
+  <string name="ui_forest" formatted="false">"포레스트"</string>
+  <string name="ui_monochrome" formatted="false">"모노크롬"</string>
+  <string name="ui_sunset_amber" formatted="false">"선셋 앰버"</string>
+  <string name="ui_warm_sand" formatted="false">"샌드 라이트"</string>
+  <string name="ui_mist_lavender" formatted="false">"미스트 라벤더"</string>
+  <string name="ui_ice_mint" formatted="false">"아이스 민트"</string>
+  <string name="ui_burgundy_rose" formatted="false">"버건디 로즈"</string>
+  <string name="ui_automatic" formatted="false">"자동"</string>
+  <string name="ui_hardware" formatted="false">"하드웨어"</string>
+  <string name="ui_software" formatted="false">"소프트웨어"</string>
+  <string name="ui_box_office" formatted="false">"박스오피스"</string>
+  <string name="ui_new_this_week" formatted="false">"🆕 이번 주 신작"</string>
+  <string name="ui_latest_community_posts" formatted="false">"💬 커뮤니티 최신글"</string>
+  <string name="ui_movies_on_streaming" formatted="false">"🎬 영화 OTT"</string>
+  <string name="ui_trending_movies" formatted="false">"🔥 실시간 트렌딩 영화"</string>
+  <string name="ui_trending_tv" formatted="false">"📺 실시간 트렌딩 TV"</string>
+  <string name="ui_now_playing" formatted="false">"🎬 현재 상영작"</string>
+  <string name="ui_coming_soon" formatted="false">"📅 개봉 예정"</string>
+  <string name="ui_top_rated_tv" formatted="false">"🏆 최고 평점 TV"</string>
+  <string name="ui_popular_korean_tv" formatted="false">"🇰🇷 한국 인기 예능/드라마"</string>
+  <string name="ui_popular_by_streaming_service" formatted="false">"📡 OTT 플랫폼별 인기"</string>
+  <string name="ui_member_reviews" formatted="false">"⭐ 회원리뷰"</string>
+  <string name="ui_announcements" formatted="false">"📢 공지사항"</string>
+  <string name="ui_introductions" formatted="false">"👋 가입인사"</string>
+  <string name="ui_general_discussion" formatted="false">"💬 자유게시판"</string>
+  <string name="ui_gallery" formatted="false">"🖼️ 갤러리"</string>
+  <string name="ui_questions_and_answers" formatted="false">"❓ 질문답변"</string>
+  <string name="ui_points_leaderboard" formatted="false">"포인트 랭킹"</string>
+  <string name="ui_points_shop" formatted="false">"포인트샵"</string>
+  <string name="ui_thumbnails" formatted="false">"썸네일"</string>
+  <string name="ui_list" formatted="false">"리스트"</string>
+  <string name="ui_small" formatted="false">"작게"</string>
+  <string name="ui_medium" formatted="false">"보통"</string>
+  <string name="ui_large" formatted="false">"크게"</string>
+  <string name="ui_original" formatted="false">"원본"</string>
+  <string name="ui_white" formatted="false">"흰색"</string>
+  <string name="ui_yellow" formatted="false">"노랑"</string>
+  <string name="ui_sky_blue" formatted="false">"하늘"</string>
+  <string name="ui_lime" formatted="false">"연두"</string>
+  <string name="ui_pink" formatted="false">"분홍"</string>
+  <string name="ui_translucent" formatted="false">"반투명"</string>
+  <string name="ui_none" formatted="false">"없음"</string>
+  <string name="ui_black" formatted="false">"검정"</string>
+  <string name="ui_fit" formatted="false">"비율 맞춤"</string>
+  <string name="ui_zoom_to_fill" formatted="false">"꽉 차게"</string>
+  <string name="ui_stretch" formatted="false">"화면 채움"</string>
+  <string name="ui_auto_detect_utf_8_cp949" formatted="false">"자동 감지 (UTF-8 · CP949)"</string>
+  <string name="ui_season_episode" formatted="false">"시즌 %1$s · %2$s화"</string>
+  <string name="ui_season" formatted="false">"시즌 %1$s"</string>
+  <string name="ui_audio" formatted="false">"오디오"</string>
+  <string name="ui_device_folder" formatted="false">"기기 폴더"</string>
+  <string name="ui_shared_folder" formatted="false">"공유 폴더"</string>
+  <string name="ui_this_device" formatted="false">"이 기기"</string>
+  <string name="ui_all" formatted="false">"전체"</string>
+  <string name="ui_local" formatted="false">"로컬"</string>
+  <string name="ui_favorites" formatted="false">"즐겨찾기"</string>
+  <string name="ui_logo" formatted="false">"%1$s 로고"</string>
+  <string name="ui_version" formatted="false">"버전"</string>
+  <string name="ui_view_tutorial" formatted="false">"사용법 다시 보기"</string>
+  <string name="ui_legal_notices_english" formatted="false">"법적공지 (영문)"</string>
+  <string name="ui_email" formatted="false">"메일 앱에서 "</string>
+  <string name="ui_for_support" formatted="false">"으로 문의해 주세요."</string>
+  <string name="ui_feedback" formatted="false">"피드백 · "</string>
+  <string name="ui_app_data_and_privacy" formatted="false">"앱 데이터 처리 안내"</string>
+  <string name="ui_privacy_policy" formatted="false">"개인정보처리방침"</string>
+  <string name="ui_close" formatted="false">"닫기"</string>
+  <string name="ui_video_codecs" formatted="false">"비디오 코덱"</string>
+  <string name="ui_supported_resolutions_and_profiles_depend_on_your_device" formatted="false">"지원 해상도와 프로필은 기기의 디코더에 따라 달라집니다."</string>
+  <string name="ui_audio_codecs" formatted="false">"오디오 코덱"</string>
+  <string name="ui_file_formats" formatted="false">"파일 형식"</string>
+  <string name="ui_multichannel_output_depends_on_the_file_and_your" formatted="false">"멀티채널 출력은 파일과 연결한 기기의 지원 형식에 따라 달라집니다."</string>
+  <string name="ui_the_app_reads_the_videos_and_folders_you" formatted="false">"안드로이드에서 직접 선택한 영상이나 폴더만 읽습니다. 재생 기록, 즐겨찾기, 설정, 영상 폴더 목록과 자막은 기기에 저장됩니다."</string>
+  <string name="ui_to_search_for_titles_and_add_posters_the" formatted="false">"작품 검색과 포스터 자동 추가는 파일명에서 추출한 작품 제목을 왓치몽에 보냅니다. 네트워크 서버 주소, 폴더 경로, 영상 파일은 이 검색에 전송하지 않습니다. 자동 추가는 설정의 목록 메뉴에서 선택할 수 있습니다. OpenSubtitles를 사용하면 제목·언어·회차와 해당하는 경우 파일 해시를 OpenSubtitles로 보냅니다."</string>
+  <string name="ui_network_playback_connects_to_the_server_you_specify" formatted="false">"네트워크 영상은 사용자가 지정한 서버에 연결합니다. 저장된 인증정보는 암호화됩니다. 일반 FTP와 HTTP WebDAV는 익명 연결만 사용합니다."</string>
+  <string name="ui_if_you_have_a_saved_opensubtitles_session_downloads" formatted="false">"이전에 저장한 OpenSubtitles 세션이 있으면 자막 다운로드 요청에 토큰을 사용하며 설정에서 로그아웃할 수 있습니다. 시청 기록과 메타데이터 캐시는 설정의 목록 메뉴에서 지울 수 있습니다."</string>
+  <string name="ui_privacy_policy_2" formatted="false">"%1$s 개인정보처리방침"</string>
+  <string name="ui_choose_folders_and_videos_to_display" formatted="false">"표시 폴더 및 영상 선택"</string>
+  <string name="ui_search_library" formatted="false">"라이브러리 검색"</string>
+  <string name="ui_saved" formatted="false">"저장됨"</string>
+  <string name="ui_connect_to_a_server" formatted="false">"네트워크 연결"</string>
+  <string name="ui_visible_folders" formatted="false">"표시 폴더"</string>
+  <string name="ui_resume" formatted="false">"이어서 재생"</string>
+  <string name="ui_play" formatted="false">"재생"</string>
+  <string name="ui_favorite" formatted="false">"✓ 즐겨찾기"</string>
+  <string name="ui_favorite_2" formatted="false">"+ 즐겨찾기"</string>
+  <string name="ui_no_videos_to_show" formatted="false">"표시할 영상이 없습니다."</string>
+  <string name="ui_open_video_file" formatted="false">"영상 파일 열기"</string>
+  <string name="ui_add_video_folder" formatted="false">"영상 폴더 추가"</string>
+  <string name="ui_continue_watching" formatted="false">"이어보기"</string>
+  <string name="ui_view_all" formatted="false">"전체 보기 ›"</string>
+  <string name="ui_my_library" formatted="false">"내 라이브러리"</string>
+  <string name="ui_titles" formatted="false">"%1$s편 ›"</string>
+  <string name="ui_recently_added" formatted="false">"최근 추가"</string>
+  <string name="ui_watchmong" formatted="false">"왓치몽"</string>
+  <string name="ui_explore_titles" formatted="false">"작품 찾아보기 ›"</string>
+  <string name="ui_continue_watching_2" formatted="false">"이어보기 (%1$s)"</string>
+  <string name="ui_nothing_to_resume_yet_your_position_is_saved" formatted="false">"이어볼 영상이 아직 없습니다. 영상을 재생하면 멈춘 위치가 자동으로 저장됩니다."</string>
+  <string name="ui_remove_from_continue_watching" formatted="false">"이어보기에서 제거"</string>
+  <string name="ui_uncategorized" formatted="false">"미분류"</string>
+  <string name="ui_episodes" formatted="false">"%1$s · 회차 %2$s개"</string>
+  <string name="ui_refresh" formatted="false">"새로고침"</string>
+  <string name="ui_switch_view" formatted="false">"보기 전환"</string>
+  <string name="ui_my_library_2" formatted="false">"내 라이브러리 (%1$s)"</string>
+  <string name="ui_search_by_title_or_file_name" formatted="false">"작품명 · 파일명 검색"</string>
+  <string name="ui_by_title" formatted="false">"제목별"</string>
+  <string name="ui_by_folder" formatted="false">"폴더별"</string>
+  <string name="ui_by_genre" formatted="false">"장르별"</string>
+  <string name="ui_loading_genres_from_watchmong" formatted="false">"왓치몽 장르를 불러오는 중…"</string>
+  <string name="ui_reload_genres" formatted="false">"장르 다시 불러오기"</string>
+  <string name="ui_sort" formatted="false">"정렬"</string>
+  <string name="ui_title" formatted="false">"제목순"</string>
+  <string name="ui_newest" formatted="false">"최신순"</string>
+  <string name="ui_file_size" formatted="false">"용량순"</string>
+  <string name="ui_duration" formatted="false">"재생시간순"</string>
+  <string name="ui_no_videos_in_this_genre" formatted="false">"이 장르에 해당하는 영상이 없습니다."</string>
+  <string name="ui_no_indexed_network_videos" formatted="false">"색인된 네트워크 영상이 없습니다."</string>
+  <string name="ui_no_videos_in_the_selected_folders" formatted="false">"선택한 폴더에 표시할 영상이 없습니다."</string>
+  <string name="ui_no_videos_to_show_check_your_video_folders" formatted="false">"표시할 영상이 없습니다. 설정의 영상 폴더나 네트워크 소스를 확인해 주세요."</string>
+  <string name="ui_couldn_t_load_search_results" formatted="false">"검색 결과를 가져오지 못했습니다."</string>
+  <string name="ui_my_account" formatted="false">"내 정보 (%1$s)"</string>
+  <string name="ui_my_account_2" formatted="false">"내 정보"</string>
+  <string name="ui_search" formatted="false">"검색"</string>
+  <string name="ui_search_watchmong" formatted="false">"왓치몽 작품 검색"</string>
+  <string name="ui_search_results" formatted="false">"검색 결과"</string>
+  <string name="ui_clear_search" formatted="false">"검색 지우기"</string>
+  <string name="ui_show_all_selected_watchmong_sections" formatted="false">"선택한 왓치몽 메뉴 전체 보기"</string>
+  <string name="ui_no_results_found" formatted="false">"검색 결과가 없습니다."</string>
+  <string name="ui_nothing_to_show_yet" formatted="false">"현재 표시할 항목이 없습니다."</string>
+  <string name="ui_couldn_t_open_the_browser" formatted="false">"웹 브라우저를 열 수 없습니다."</string>
+  <string name="ui_title_url_unavailable" formatted="false">"작품 주소를 확인할 수 없습니다"</string>
+  <string name="ui_read_the_original_on_watchmong" formatted="false">"왓치몽에서 원문 보기 ↗"</string>
+  <string name="ui_view_details_on_watchmong" formatted="false">"왓치몽에서 자세히 보기 ↗"</string>
+  <string name="ui_loading_synopsis_streaming_services_and_reviews" formatted="false">"작품 줄거리·OTT·리뷰 불러오는 중..."</string>
+  <string name="ui_available_on" formatted="false">"시청 가능 OTT: %1$s"</string>
+  <string name="ui_the_synopsis_is_unavailable_here_open_the_title" formatted="false">"앱에서 줄거리를 가져오지 못했습니다. 작품 페이지에서 확인할 수 있습니다."</string>
+  <string name="ui_watch_trailer" formatted="false">"▶ 예고편 보기"</string>
+  <string name="ui_recent_reviews" formatted="false">"최근 리뷰"</string>
+  <string name="ui_loading_titles" formatted="false">"작품 불러오는 중…"</string>
+  <string name="ui_loading_more_titles" formatted="false">"다음 작품 불러오는 중…"</string>
+  <string name="ui_try_again" formatted="false">"다시 시도"</string>
+  <string name="ui_retry_loading_more" formatted="false">"다음 목록 다시 불러오기"</string>
+  <string name="ui_refresh_watchmong_details" formatted="false">"왓치몽 정보 새로고침"</string>
+  <string name="ui_synopsis" formatted="false">"줄거리"</string>
+  <string name="ui_no_synopsis_available" formatted="false">"표시할 줄거리가 없습니다."</string>
+  <string name="ui_genre" formatted="false">"장르"</string>
+  <string name="ui_streaming_service" formatted="false">"방영 OTT"</string>
+  <string name="ui_file" formatted="false">"파일"</string>
+  <string name="ui_location" formatted="false">"위치"</string>
+  <string name="ui_play_2" formatted="false">"재생하기"</string>
+  <string name="ui_view_details_on_watchmong_2" formatted="false">"왓치몽에서 자세히 보기"</string>
+  <string name="ui_link_a_watchmong_title" formatted="false">"왓치몽 작품 연결"</string>
+  <string name="ui_in_watch_later" formatted="false">"✓ 나중에 보기에 담김"</string>
+  <string name="ui_watch_later" formatted="false">"+ 나중에 보기에 담기"</string>
+  <string name="ui_remove_from_favorites" formatted="false">"★ 즐겨찾기 해제"</string>
+  <string name="ui_add_to_favorites" formatted="false">"☆ 즐겨찾기 추가"</string>
+  <string name="ui_director" formatted="false">"감독 · %1$s"</string>
+  <string name="ui_cast" formatted="false">"출연진 · %1$s"</string>
+  <string name="ui_couldn_t_load_episode_information_from_watchmong" formatted="false">"왓치몽 회차 정보를 불러오지 못했습니다."</string>
+  <string name="ui_close_episodes" formatted="false">"회차 목록 닫기"</string>
+  <string name="ui_episode" formatted="false">"%1$s화"</string>
+  <string name="ui_now_playing_2" formatted="false">"재생 중"</string>
+  <string name="ui_not_in_your_library" formatted="false">"라이브러리에 없음"</string>
+  <string name="ui_select_a_file_to_play" formatted="false">"재생할 파일 선택"</string>
+  <string name="ui_no_synopsis_for_this_episode" formatted="false">"등록된 회차 줄거리가 없습니다."</string>
+  <string name="ui_no_episodes_to_show_for_this_season" formatted="false">"이 시즌에 표시할 회차가 없습니다."</string>
+  <string name="ui_local_and_network_videos" formatted="false">"로컬 · 네트워크 %1$s개"</string>
+  <string name="ui_videos" formatted="false">"영상 %1$s개"</string>
+  <string name="ui_no_videos_in_progress" formatted="false">"진행 중인 영상 없음"</string>
+  <string name="ui_to_resume" formatted="false">"%1$s개 이어볼 수 있음"</string>
+  <string name="ui_servers_videos" formatted="false">"서버 %1$s개 · 영상 %2$s개"</string>
+  <string name="ui_open_file" formatted="false">"파일 열기"</string>
+  <string name="ui_videos_2" formatted="false">"%1$s · 영상 %2$s개"</string>
+  <string name="ui_videos_from_the_selected_folder_will_appear_in" formatted="false">"선택한 폴더의 영상이 라이브러리에 표시됩니다."</string>
+  <string name="ui_choose_folder" formatted="false">"폴더 선택"</string>
+  <string name="ui_open_a_file" formatted="false">"파일 직접 열기"</string>
+  <string name="ui_recently_watched" formatted="false">"최근 이어보기"</string>
+  <string name="ui_remove_from_favorites_2" formatted="false">"즐겨찾기 해제"</string>
+  <string name="ui_add_to_favorites_2" formatted="false">"즐겨찾기 추가"</string>
+  <string name="ui_close_playback_options" formatted="false">"재생 옵션 닫기"</string>
+  <string name="ui_view_synopsis" formatted="false">"줄거리 보기"</string>
+  <string name="ui_go_back" formatted="false">"뒤로가기"</string>
+  <string name="ui_share_moment" formatted="false">"모먼트 공유"</string>
+  <string name="ui_replay" formatted="false">"다시 보기"</string>
+  <string name="ui_share" formatted="false">"공유"</string>
+  <string name="ui_delete" formatted="false">"삭제"</string>
+  <string name="ui_delete_this_moment" formatted="false">"이 모먼트를 삭제할까요?"</string>
+  <string name="ui_cancel" formatted="false">"취소"</string>
+  <string name="ui_shared_moment" formatted="false">"공유받은 모먼트"</string>
+  <string name="ui_choose_the_source_video_for_this_scene" formatted="false">"이 장면의 원본 영상을 선택해 주세요."</string>
+  <string name="ui_select_source_file" formatted="false">"원본 파일 선택"</string>
+  <string name="ui_couldn_t_export_this_range_to_mp4_check" formatted="false">"이 구간을 MP4로 변환하지 못했습니다. 영상 형식과 원본 연결을 확인해 주세요. (%1$s)"</string>
+  <string name="ui_this_device_can_t_start_the_video_converter" formatted="false">"이 기기에서는 현재 영상 변환기를 시작할 수 없습니다."</string>
+  <string name="ui_couldn_t_save_check_the_source_connection_and" formatted="false">"저장하지 못했습니다. 원본 연결과 여유 공간을 확인한 뒤 다시 시도해 주세요."</string>
+  <string name="ui_back" formatted="false">"뒤로"</string>
+  <string name="ui_trim_moment" formatted="false">"모먼트 잘라내기"</string>
+  <string name="ui_save" formatted="false">"저장"</string>
+  <string name="ui_saving" formatted="false">"저장 중"</string>
+  <string name="ui_pause_preview" formatted="false">"미리보기 일시정지"</string>
+  <string name="ui_play_selection" formatted="false">"선택 구간 재생"</string>
+  <string name="ui_replay_selection" formatted="false">"선택 구간 처음부터 다시보기"</string>
+  <string name="ui_start" formatted="false">"시작"</string>
+  <string name="ui_end" formatted="false">"종료"</string>
+  <string name="ui_save_moment" formatted="false">"모먼트 저장"</string>
+  <string name="ui_ok" formatted="false">"확인"</string>
+  <string name="ui_stop_saving" formatted="false">"저장을 중단할까요?"</string>
+  <string name="ui_stop_saving_2" formatted="false">"저장 중단"</string>
+  <string name="ui_continue_saving" formatted="false">"계속 저장"</string>
+  <string name="ui_moments" formatted="false">"모먼트"</string>
+  <string name="ui_start_handle" formatted="false">"시작 손잡이"</string>
+  <string name="ui_end_handle" formatted="false">"종료 손잡이"</string>
+  <string name="ui_forward_1_second" formatted="false">"1초 앞으로"</string>
+  <string name="ui_back_1_second" formatted="false">"1초 뒤로"</string>
+  <string name="ui_supports_smb_upnp_dlna_ftp_ftps_sftp_webdav" formatted="false">"SMB · UPnP/DLNA · FTP · FTPS · SFTP · WebDAV · URL 지원"</string>
+  <string name="ui_discover_on_wi_fi" formatted="false">"Wi-Fi 자동 검색"</string>
+  <string name="ui_add_server_manually" formatted="false">"+ 서버 직접 추가"</string>
+  <string name="ui_browse_folders" formatted="false">"폴더 탐색"</string>
+  <string name="ui_scan" formatted="false">"스캔"</string>
+  <string name="ui_edit" formatted="false">"편집"</string>
+  <string name="ui_network_videos" formatted="false">"네트워크 영상 (%1$s)"</string>
+  <string name="ui_searching" formatted="false">"검색 중..."</string>
+  <string name="ui_search_again" formatted="false">"다시 검색"</string>
+  <string name="ui_scanning_wi_fi_for_smb_445_139_ftp" formatted="false">"Wi-Fi 대역(%1$s)을 SMB(445/139) · FTP(21) · NetBIOS · mDNS · DLNA로 동시 스캔합니다."</string>
+  <string name="ui_looking_for_nearby_nas_pc_ftp_and_dlna" formatted="false">"주변 NAS · PC · FTP · DLNA 기기를 찾는 중..."</string>
+  <string name="ui_no_devices_found" formatted="false">"자동 발견된 기기가 없습니다."</string>
+  <string name="ui_index_the_folders_and_videos_shared_by_this" formatted="false">"DLNA 서버가 공유한 폴더와 하위 영상을 색인합니다."</string>
+  <string name="ui_open_ftp_folder" formatted="false">"FTP 폴더 열기"</string>
+  <string name="ui_connect" formatted="false">"연결"</string>
+  <string name="ui_reindex" formatted="false">"다시 색인"</string>
+  <string name="ui_save_and_index" formatted="false">"저장 후 색인"</string>
+  <string name="ui_allow_watchmong_to_look_up_posters_using_titles" formatted="false">"허용하면 등록한 네트워크 폴더의 파일명에서 읽은 제목을 왓치몽에 보내 포스터를 찾습니다. 개인 촬영 영상의 제목도 포함될 수 있습니다. 선택은 모든 등록 폴더에 적용되며 설정 → 목록에서 변경할 수 있습니다."</string>
+  <string name="ui_add_posters_after_network_indexing" formatted="false">"네트워크 색인 후 포스터 자동 추가"</string>
+  <string name="ui_edit_network_server" formatted="false">"네트워크 서버 편집"</string>
+  <string name="ui_add_network_server" formatted="false">"네트워크 서버 추가"</string>
+  <string name="ui_ssh_server_key_fingerprint_sha256" formatted="false">"SSH 서버 키 지문 (SHA256)"</string>
+  <string name="ui_enter_the_server_fingerprint_from_your_nas_settings" formatted="false">"NAS 관리 화면 또는 관리자에게 확인한 서버 지문을 입력하세요. 키가 바뀌면 새 지문을 확인한 후 편집하세요."</string>
+  <string name="ui_display_name" formatted="false">"표시 이름"</string>
+  <string name="ui_stream_url_https" formatted="false">"스트림 URL (https://...)"</string>
+  <string name="ui_ip_or_ddns_address" formatted="false">"IP 또는 DDNS 주소"</string>
+  <string name="ui_port" formatted="false">"포트"</string>
+  <string name="ui_share_name" formatted="false">"공유 폴더 이름"</string>
+  <string name="ui_upnp_device_description_xml_url" formatted="false">"UPnP 장치 설명 XML 주소"</string>
+  <string name="ui_remote_path_e_g_video" formatted="false">"원격 경로 (예: /video)"</string>
+  <string name="ui_username_blank_for_anonymous" formatted="false">"아이디 (익명은 비워둠)"</string>
+  <string name="ui_password" formatted="false">"비밀번호"</string>
+  <string name="ui_ftp_passive_mode" formatted="false">"FTP 패시브 모드"</string>
+  <string name="ui_ftp_active_mode" formatted="false">"FTP 액티브 모드"</string>
+  <string name="ui_encoding" formatted="false">"인코딩: %1$s"</string>
+  <string name="ui_general" formatted="false">"일반"</string>
+  <string name="ui_theme" formatted="false">"테마"</string>
+  <string name="ui_watchmong_view" formatted="false">"왓치몽 뷰"</string>
+  <string name="ui_lists" formatted="false">"목록"</string>
+  <string name="ui_video" formatted="false">"비디오"</string>
+  <string name="ui_subtitles" formatted="false">"자막"</string>
+  <string name="ui_downloads" formatted="false">"다운로드"</string>
+  <string name="ui_gestures" formatted="false">"제스처"</string>
+  <string name="ui_labs" formatted="false">"실험실"</string>
+  <string name="ui_about" formatted="false">"정보"</string>
+  <string name="ui_reset_to_defaults" formatted="false">"기본값"</string>
+  <string name="ui_view_on_home" formatted="false">"홈에서 보기"</string>
+  <string name="ui_local_library" formatted="false">"로컬 라이브러리"</string>
+  <string name="ui_read_videos_from_the_folders_you_select_including" formatted="false">"선택한 폴더의 영상만 읽고, 하위 폴더도 라이브러리에 표시합니다."</string>
+  <string name="ui_watchmong_account" formatted="false">"왓치몽 계정"</string>
+  <string name="ui_watchmong_account_2" formatted="false">"왓치몽 계정: %1$s"</string>
+  <string name="ui_sync_now" formatted="false">"지금 동기화"</string>
+  <string name="ui_unlink" formatted="false">"연동 해제"</string>
+  <string name="ui_sign_in_to_watchmong" formatted="false">"왓치몽 계정 로그인"</string>
+  <string name="ui_watchmong_view_selected" formatted="false">"왓치몽 뷰 · %1$s개 선택"</string>
+  <string name="ui_selected_sections_appear_at_the_top_of_watchmong" formatted="false">"체크한 메뉴가 왓치몽 상단에 바로 표시됩니다. 최소 4개를 선택하세요."</string>
+  <string name="ui_loading_watchmong_data" formatted="false">"왓치몽 데이터 불러오는 중..."</string>
+  <string name="ui_refresh_watchmong_now" formatted="false">"지금 왓치몽 데이터 새로고침"</string>
+  <string name="ui_media_folders_selected_folders_only" formatted="false">"미디어 탐색 폴더 (체크한 폴더만 표시)"</string>
+  <string name="ui_no_video_folders_added" formatted="false">"등록된 영상 폴더가 없습니다."</string>
+  <string name="ui_disconnect" formatted="false">"연결 해제"</string>
+  <string name="ui_automatic_lookup_sends_titles_extracted_from_file_names" formatted="false">"자동 인식을 켜면 파일명에서 추출한 작품 제목을 왓치몽에 보내 포스터와 작품 정보를 찾습니다."</string>
+  <string name="ui_look_up_titles_using_local_file_names" formatted="false">"로컬 파일명으로 작품 정보 자동 인식"</string>
+  <string name="ui_clear_metadata_cache" formatted="false">"메타데이터 캐시 삭제"</string>
+  <string name="ui_clear_viewing_history" formatted="false">"시청 기록 삭제"</string>
+  <string name="ui_playback_settings" formatted="false">"재생 설정"</string>
+  <string name="ui_automatically_play_the_next_episode" formatted="false">"시리즈 다음 회차 자동 재생"</string>
+  <string name="ui_save_playback_position" formatted="false">"이어보기 위치 자동 저장"</string>
+  <string name="ui_switch_to_landscape_during_playback" formatted="false">"재생 시 자동 가로 전환"</string>
+  <string name="ui_default_playback_speed" formatted="false">"기본 재생 속도"</string>
+  <string name="ui_default_video_fit" formatted="false">"기본 화면 맞춤"</string>
+  <string name="ui_seek_backward_forward" formatted="false">"빨리 되감기 / 감기"</string>
+  <string name="ui_s" formatted="false">"%1$s초"</string>
+  <string name="ui_video_decoders_by_codec" formatted="false">"비디오 디코더 (코덱별 선택)"</string>
+  <string name="ui_automatic_prefers_the_device_s_hardware_decoder" formatted="false">"자동은 기기 하드웨어 디코더를 우선 사용합니다."</string>
+  <string name="ui_subtitle_sources_and_default_style" formatted="false">"자막 소스 선택 · 기본 스타일"</string>
+  <string name="ui_search_device_for_subtitles" formatted="false">"로컬 저장소 자막 검색"</string>
+  <string name="ui_search_network_smb_nas_for_subtitles" formatted="false">"네트워크 (SMB · NAS) 자막 검색"</string>
+  <string name="ui_search_opensubtitles_online" formatted="false">"OpenSubtitles 온라인 자막 검색"</string>
+  <string name="ui_add_a_subtitle_file_srt_smi" formatted="false">"+ 자막 파일 직접 추가 (.srt / .smi)"</string>
+  <string name="ui_sign_out_of_opensubtitles" formatted="false">"OpenSubtitles 로그아웃"</string>
+  <string name="ui_default_subtitle_size" formatted="false">"자막 기본 크기"</string>
+  <string name="ui_default_subtitle_background" formatted="false">"자막 기본 배경"</string>
+  <string name="ui_network_buffer_and_cache" formatted="false">"네트워크 · 버퍼 · 캐시"</string>
+  <string name="ui_allow_cellular_data" formatted="false">"셀룰러 네트워크 접근 허용"</string>
+  <string name="ui_connection_timeout" formatted="false">"연결 타임아웃"</string>
+  <string name="ui_buffer_size" formatted="false">"버퍼 크기"</string>
+  <string name="ui_cache_size" formatted="false">"캐시 크기"</string>
+  <string name="ui_add_network_server_smb_ftp_sftp_webdav_upnp" formatted="false">"+ 네트워크 서버 추가 (SMB · FTP · SFTP · WebDAV · UPnP)"</string>
+  <string name="ui_download_location" formatted="false">"다운로드 저장 위치"</string>
+  <string name="ui_double_tap" formatted="false">"두 번 탭"</string>
+  <string name="ui_seek_s" formatted="false">"탐색 · %1$s초"</string>
+  <string name="ui_swipe_up_or_down" formatted="false">"위아래로 밀기"</string>
+  <string name="ui_brightness_and_volume" formatted="false">"밝기 · 볼륨"</string>
+  <string name="ui_swipe_left_or_right" formatted="false">"좌우로 밀기"</string>
+  <string name="ui_seek" formatted="false">"탐색"</string>
+  <string name="ui_long_press" formatted="false">"길게 누르기"</string>
+  <string name="ui_playback_speed" formatted="false">"재생 속도"</string>
+  <string name="ui_video_enhancement_up_to_4k" formatted="false">"화질 개선 · 최대 4K"</string>
+  <string name="ui_enhance_detail_in_supported_sdr_videos_at_up" formatted="false">"지원되는 SDR 영상의 디테일을 보정하고 최대 4K UHD로 처리합니다. 재생 화면에서 적용 상태를 확인할 수 있습니다."</string>
+  <string name="ui_email_2" formatted="false">"이메일"</string>
+  <string name="ui_sign_in" formatted="false">"로그인"</string>
+  <string name="ui_edit_server" formatted="false">"서버 편집"</string>
+  <string name="ui_add_this_folder" formatted="false">"이 폴더 등록"</string>
+  <string name="ui_server_browser" formatted="false">"서버 탐색기"</string>
+  <string name="ui_upnp_dlna_server_media_folders" formatted="false">"UPnP/DLNA · 서버 미디어 폴더"</string>
+  <string name="ui_path" formatted="false">"경로: /%1$s"</string>
+  <string name="ui_parent_folder" formatted="false">"↑ 상위 폴더로 이동 (..)"</string>
+  <string name="ui_browse_error" formatted="false">"탐색 오류"</string>
+  <string name="ui_this_folder_contains_no_visible_subfolders_or_videos" formatted="false">"이 폴더에 표시할 하위 폴더나 영상 파일이 없습니다."</string>
+  <string name="ui_watchmong_poster" formatted="false">"왓치몽 포스터"</string>
+  <string name="ui_tv_series_episodes" formatted="false">"TV 시리즈 · 회차 %1$s개"</string>
+  <string name="ui_folder" formatted="false">"폴더"</string>
+  <string name="ui_video_file" formatted="false">"영상 파일"</string>
+  <string name="ui_off" formatted="false">"꺼짐"</string>
+  <string name="ui_preparing" formatted="false">"준비 중"</string>
+  <string name="ui_active" formatted="false">"적용 중"</string>
+  <string name="ui_unavailable_on_this_audio_output" formatted="false">"현재 오디오 출력에서 지원하지 않음"</string>
+  <string name="ui_moments_trim_video" formatted="false">"모먼트 · 영상 잘라내기"</string>
+  <string name="ui_use_the_scissors_to_select_up_to_two" formatted="false">"가위 버튼으로 최대 2분의 구간을 골라 MP4로 저장하고 공유합니다."</string>
+  <string name="ui_play_original_hdr" formatted="false">"HDR 원본 재생"</string>
+  <string name="ui_play_hdr_on_compatible_displays_when_off_request" formatted="false">"지원 화면에서 HDR 원본을 출력합니다. 끄면 지원 디코더에 SDR 변환을 요청합니다."</string>
+  <string name="ui_play_360_videos" formatted="false">"360° 파일 재생"</string>
+  <string name="ui_drag_to_look_around_in_equirectangular_videos" formatted="false">"등거리 원통형 영상에서 화면을 끌어 시점을 바꿀 수 있습니다."</string>
+  <string name="ui_playback_information_overlay" formatted="false">"재생 정보 오버레이"</string>
+  <string name="ui_volume_boost_6_db" formatted="false">"볼륨 증폭 (+6 dB)"</string>
+  <string name="ui_volume_normalization" formatted="false">"음량 보정"</string>
+  <string name="ui_cast_screen" formatted="false">"화면 전송"</string>
+  <string name="ui_couldn_t_open_cast_settings_use_cast_or" formatted="false">"이 기기에서는 전송 설정을 열 수 없습니다. 빠른 설정의 화면 전송이나 Smart View를 사용해 주세요."</string>
+  <string name="ui_device_cast_settings" formatted="false">"기기의 화면 전송 설정"</string>
+  <string name="ui_couldn_t_open_google_home_check_that_the" formatted="false">"Google Home 앱을 열 수 없습니다. 앱이 설치되어 있는지 확인해 주세요."</string>
+  <string name="ui_select_a_tv_to_start_mirroring_then_return" formatted="false">"TV를 선택해 화면 미러링을 시작한 뒤 재생 화면으로 돌아오세요."</string>
+  <string name="ui_on_galaxy_devices_you_can_also_connect_using" formatted="false">"갤럭시는 빠른 설정의 Smart View에서도 연결할 수 있습니다."</string>
+  <string name="ui_playback_position" formatted="false">"재생 위치"</string>
+  <string name="ui_unlock_controls" formatted="false">"잠금 해제"</string>
+  <string name="ui_lock_controls" formatted="false">"화면 잠금"</string>
+  <string name="ui_exit_full_screen" formatted="false">"전체 화면 종료"</string>
+  <string name="ui_full_screen" formatted="false">"전체 화면"</string>
+  <string name="ui_audio_settings" formatted="false">"오디오 설정"</string>
+  <string name="ui_subtitle_tracks" formatted="false">"자막 목록"</string>
+  <string name="ui_video_settings" formatted="false">"비디오 설정"</string>
+  <string name="ui_title_information_and_synopsis" formatted="false">"작품 정보 · 줄거리"</string>
+  <string name="ui_more_settings" formatted="false">"더보기 설정"</string>
+  <string name="ui_episodes_2" formatted="false">"시리즈 회차"</string>
+  <string name="ui_turn_off_night_brightness" formatted="false">"야간 밝기 해제"</string>
+  <string name="ui_night_brightness" formatted="false">"야간 밝기"</string>
+  <string name="ui_unmute" formatted="false">"음소거 해제"</string>
+  <string name="ui_mute" formatted="false">"음소거"</string>
+  <string name="ui_aspect_ratio" formatted="false">"화면 비율 · %1$s"</string>
+  <string name="ui_exit_full_view" formatted="false">"전체보기 종료"</string>
+  <string name="ui_full_view" formatted="false">"전체보기"</string>
+  <string name="ui_previous_video" formatted="false">"이전 영상"</string>
+  <string name="ui_back_seconds" formatted="false">"%1$s초 뒤로"</string>
+  <string name="ui_pause" formatted="false">"일시정지"</string>
+  <string name="ui_forward_seconds" formatted="false">"%1$s초 앞으로"</string>
+  <string name="ui_next_video" formatted="false">"다음 영상"</string>
+  <string name="ui_playback_speed_2" formatted="false">"재생 배속"</string>
+  <string name="ui_picture_in_picture_pip" formatted="false">"작은 창으로 재생 (PiP)"</string>
+  <string name="ui_embedded_subtitle_track" formatted="false">"영상 자막 트랙"</string>
+  <string name="ui_subtitle_track" formatted="false">"자막 트랙 %1$s"</string>
+  <string name="ui_couldn_t_open_picture_in_picture_check_this" formatted="false">"작은 창을 열 수 없습니다. 앱의 화면 속 화면 허용 설정을 확인해 주세요."</string>
+  <string name="ui_no_biography_available" formatted="false">"표시할 인물 소개가 없습니다."</string>
+  <string name="ui_more_on_watchmong" formatted="false">"왓치몽에서 더보기"</string>
+  <string name="ui_back_to_synopsis" formatted="false">"줄거리로"</string>
+  <string name="ui_favorite_3" formatted="false">"★ 즐겨찾기"</string>
+  <string name="ui_favorite_4" formatted="false">"☆ 즐겨찾기"</string>
+  <string name="ui_no_synopsis_available_2" formatted="false">"등록된 줄거리가 없습니다."</string>
+  <string name="ui_director_2" formatted="false">"감독"</string>
+  <string name="ui_cast_2" formatted="false">"출연"</string>
+  <string name="ui_cast_3" formatted="false">"출연진"</string>
+  <string name="ui_more_about_this_title" formatted="false">"작품 더보기"</string>
+  <string name="ui_playback_error" formatted="false">"재생 오류: %1$s"</string>
+  <string name="ui_video_scale" formatted="false">"영상 크기 %1$s%%"</string>
+  <string name="ui_volume" formatted="false">"음량 %1$s%%"</string>
+  <string name="ui_contrast" formatted="false">"명암 %1$s%%"</string>
+  <string name="ui_contrast_adjustment_is_unavailable_for_this_video" formatted="false">"현재 영상에서는 명암 조절을 사용할 수 없습니다"</string>
+  <string name="ui_share_video" formatted="false">"동영상 공유"</string>
+  <string name="ui_share_file" formatted="false">"파일 공유"</string>
+  <string name="ui_video_saved_to_movies_watchmong" formatted="false">"Movies/Watchmong에 동영상을 저장했습니다."</string>
+  <string name="ui_video_saved_to_the_selected_location" formatted="false">"선택한 위치에 동영상을 저장했습니다."</string>
+  <string name="ui_aspect_ratio_2" formatted="false">"화면비: %1$s"</string>
+  <string name="ui_video_enhancement_off" formatted="false">"화질 개선 꺼짐"</string>
+  <string name="ui_video_enhancement_active" formatted="false">"화질 개선 적용 중"</string>
+  <string name="ui_video_enhancement_unavailable" formatted="false">"화질 개선 미지원"</string>
+  <string name="ui_video_enhancement_failed_playing_original" formatted="false">"화질 개선 오류 · 기본 재생 중"</string>
+  <string name="ui_subtitle_timing_s" formatted="false">"자막 싱크 %1$s초"</string>
+  <string name="ui_select_external_subtitles_to_adjust_timing" formatted="false">"외부 자막 선택 후 싱크 조절"</string>
+  <string name="ui_reset" formatted="false">"초기화"</string>
+  <string name="ui_0_5_s" formatted="false">"−0.5초"</string>
+  <string name="ui_0_1_s" formatted="false">"−0.1초"</string>
+  <string name="ui_0_1_s_2" formatted="false">"+0.1초"</string>
+  <string name="ui_0_5_s_2" formatted="false">"+0.5초"</string>
+  <string name="ui_earlier_later" formatted="false">"− 먼저 표시 · + 나중에 표시"</string>
+  <string name="ui_hdr_playback" formatted="false">"HDR 재생"</string>
+  <string name="ui_360_playback" formatted="false">"360° 재생"</string>
+  <string name="ui_4k_upscaler" formatted="false">"4K 업스케일러"</string>
+  <string name="ui_video_decoder" formatted="false">"비디오 디코더"</string>
+  <string name="ui_show_subtitles" formatted="false">"자막 표시"</string>
+  <string name="ui_choose_subtitle_file" formatted="false">"자막 파일 선택"</string>
+  <string name="ui_volume_boost_nvolume_normalization" formatted="false">"볼륨 증폭 · %1$s\n음량 보정 · %2$s"</string>
+  <string name="ui_detected_audio" formatted="false">"감지된 오디오: %1$s"</string>
+  <string name="ui_standard_audio" formatted="false">"표준 오디오"</string>
+  <string name="ui_hdmi_dolby_atmos_passthrough" formatted="false">"HDMI Dolby Atmos 패스스루"</string>
+  <string name="ui_hdmi_dts_passthrough" formatted="false">"HDMI DTS 패스스루"</string>
+  <string name="ui_cast_or_mirror" formatted="false">"기기 전송 · 미러링"</string>
+  <string name="ui_aspect_ratio_3" formatted="false">"화면 비율: %1$s"</string>
+  <string name="ui_switch" formatted="false">"전환"</string>
+  <string name="ui_playback_speed_3" formatted="false">"재생 속도: %1$s×"</string>
+  <string name="ui_change_speed" formatted="false">"배속 변경"</string>
+  <string name="ui_subtitle_settings_and_search" formatted="false">"자막 설정 · 검색"</string>
+  <string name="ui_size" formatted="false">"크기"</string>
+  <string name="ui_background" formatted="false">"배경"</string>
+  <string name="ui_find_on_device" formatted="false">"내부에서 찾기"</string>
+  <string name="ui_choose_a_subtitle_file_srt_smi" formatted="false">"기기에서 자막 파일(.srt / .smi) 선택"</string>
+  <string name="ui_apply" formatted="false">"적용"</string>
+  <string name="ui_language" formatted="false">"언어"</string>
+  <string name="ui_korean" formatted="false">"한국어"</string>
+  <string name="ui_korean_english" formatted="false">"한+영"</string>
+  <string name="ui_english" formatted="false">"영어"</string>
+  <string name="ui_enter_a_movie_or_tv_title" formatted="false">"영화·드라마 제목 입력"</string>
+  <string name="ui_searching_2" formatted="false">"검색 중"</string>
+  <string name="ui_search_by_title_id_or_name_language_and" formatted="false">"작품 ID 또는 제목, 선택한 언어·회차로 검색합니다."</string>
+  <string name="ui_results_scroll_to_select" formatted="false">"검색 결과 %1$s개 (스크롤하여 선택)"</string>
+  <string name="ui_applied" formatted="false">"적용됨"</string>
+  <string name="ui_downloading" formatted="false">"받는 중"</string>
+  <string name="ui_download" formatted="false">"받기"</string>
+  <string name="ui_add_videos_to_your_library" formatted="false">"영상을 라이브러리에 추가하세요"</string>
+  <string name="ui_choose_add_video_folder_in_settings_for_a" formatted="false">"설정의 ‘영상 폴더 추가’에서 영상이 든 폴더를 선택하세요. NAS나 PC는 네트워크 메뉴에서 연결할 수 있어요."</string>
+  <string name="ui_example_showing_how_to_add_a_video_folder" formatted="false">"홈 화면에서 영상 폴더 추가 버튼을 탭하는 예시"</string>
+  <string name="ui_tap_the_video_for_playback_controls" formatted="false">"영상을 탭해 재생을 조절하세요"</string>
+  <string name="ui_tap_once_to_show_the_controls_use_the" formatted="false">"영상을 한 번 탭하면 조작 버튼이 나타나요. 아래 가운데에서 재생을 조절하고, 오른쪽 위에서 자막과 설정을 열 수 있어요."</string>
+  <string name="ui_playback_controls_and_progress_bar_after_tapping_a" formatted="false">"영상을 탭하면 나타나는 재생 버튼과 진행바"</string>
+  <string name="ui_choose_an_episode" formatted="false">"회차를 골라 보세요"</string>
+  <string name="ui_during_a_tv_series_tap_episodes_on_the" formatted="false">"TV 시리즈를 재생할 때 오른쪽 회차 버튼을 누르면 시즌별 제목과 왓치몽 줄거리가 열립니다. 내 라이브러리에 있는 회차를 눌러 재생하세요."</string>
+  <string name="ui_season_and_episode_list_opening_from_the_right" formatted="false">"오른쪽에서 펼쳐지는 시즌별 회차 목록"</string>
+  <string name="ui_continue_with_the_next_episode" formatted="false">"다음 회차 이어서 보기"</string>
+  <string name="ui_turn_on_automatically_play_the_next_episode_in" formatted="false">"설정 → 재생에서 ‘시리즈 다음 회차 자동 재생’을 켜세요. 한 회가 끝나면 같은 시리즈에서 다음으로 보유한 회차가 재생됩니다."</string>
+  <string name="ui_playback_setting_and_the_transition_from_episode_1" formatted="false">"재생 설정 스위치와 1화에서 2화로 넘어가는 예시"</string>
+  <string name="ui_save_a_scene_to_watch_again" formatted="false">"다시 보고 싶은 장면 저장"</string>
+  <string name="ui_turn_on_moments_in_labs_and_tap_the" formatted="false">"실험실에서 모먼트를 켜고 재생 화면의 가위를 누르세요. 초록·빨강 손잡이로 최대 2분을 고른 뒤 미리 보고 MP4로 저장하세요."</string>
+  <string name="ui_moments_setting_scissors_button_and_selected_range" formatted="false">"모먼트 설정 또는 가위 버튼과 선택 구간"</string>
+  <string name="ui_open_from_your_gallery" formatted="false">"갤러리에서 바로 열기"</string>
+  <string name="ui_share_a_video_from_gallery_or_use_open" formatted="false">"갤러리에서 동영상을 공유하거나 내 파일에서 연결 앱을 고른 뒤 %1$s를 선택하세요."</string>
+  <string name="ui_choosing_the_player_from_the_share_sheet" formatted="false">"공유 화면에서 재생 앱을 선택하는 예시"</string>
+  <string name="ui_swipe_along_either_side" formatted="false">"화면 양옆을 위아래로 밀어 보세요"</string>
+  <string name="ui_on_supported_videos_swipe_the_left_side_to" formatted="false">"지원 영상에서는 왼쪽을 밀면 화면 명암이, 오른쪽을 밀면 음량이 바뀌어요. 위로 밀면 높아지고 아래로 밀면 낮아져요."</string>
+  <string name="ui_a_finger_moving_along_the_sides_of_the" formatted="false">"재생 화면의 왼쪽과 오른쪽에서 위아래로 움직이는 손가락"</string>
+  <string name="ui_pinch_to_zoom" formatted="false">"두 손가락으로 영상을 확대하세요"</string>
+  <string name="ui_pinch_in_or_out_to_change_the_zoom" formatted="false">"일반 영상에서 두 손가락을 벌리면 확대되고 오므리면 축소돼요. 왼쪽 아래 화면 비율 버튼으로 맞춤 방식을 바꿀 수 있어요."</string>
+  <string name="ui_zooming_with_two_fingers" formatted="false">"두 손가락 사이의 거리에 따라 커지고 작아지는 영상"</string>
+  <string name="ui_keep_watching_in_a_small_window" formatted="false">"작은 창에서도 이어보세요"</string>
+  <string name="ui_tap_pip_at_the_bottom_right_on_a" formatted="false">"재생 화면 오른쪽 아래의 작은 창 버튼을 누르세요. PiP를 지원하는 기기에서는 다른 앱을 보면서도 영상을 이어볼 수 있어요."</string>
+  <string name="ui_pip_button_and_video_moving_into_a_small" formatted="false">"오른쪽 아래 PiP 버튼을 누르면 영상이 작은 창으로 전환되는 예시"</string>
+  <string name="ui_tutorial" formatted="false">"사용법  ·  %1$s / %2$s"</string>
+  <string name="ui_skip" formatted="false">"건너뛰기"</string>
+  <string name="ui_tutorial_step" formatted="false">"사용법 단계"</string>
+  <string name="ui_previous" formatted="false">"이전"</string>
+  <string name="ui_get_started" formatted="false">"시작하기"</string>
+  <string name="ui_next" formatted="false">"다음"</string>
+  <string name="ui_season_1" formatted="false">"시즌 1"</string>
+  <string name="ui_episode_1_first_meeting" formatted="false">"1화 · 첫 만남"</string>
+  <string name="ui_episode_2_a_new_path" formatted="false">"2화 · 낯선 길"</string>
+  <string name="ui_the_two_set_out_together_again" formatted="false">"두 사람이 다시 길을 떠납니다."</string>
+  <string name="ui_play_the_next_episode_automatically" formatted="false">"다음 회차 자동 재생"</string>
+  <string name="ui_season_1_episode_2" formatted="false">"시즌 1 · 2화  ▶"</string>
+  <string name="ui_season_1_episode_1" formatted="false">"시즌 1 · 1화"</string>
+  <string name="ui_start_00_15_end_00_45_save_mp4" formatted="false">"시작 00:15     종료 00:45     MP4 저장"</string>
+  <string name="ui_subtitle_color" formatted="false">"자막 글자색 · %1$s"</string>
+  <string name="ui_subtitle_color_2" formatted="false">"자막 색상 %1$s"</string>
+  <string name="ui_video_url" formatted="false">"영상 URL"</string>
+  <string name="ui_series" formatted="false">"시리즈"</string>
+  <string name="ui_history" formatted="false">"시청 기록"</string>
+  <string name="ui_watch_later_2" formatted="false">"나중에 보기"</string>
+  <string name="ui_moments_2" formatted="false">"모먼트 (%1$s)"</string>
+  <string name="ui_tap_the_scissors_during_playback_to_save_a" formatted="false">"영상 재생 중 가위 버튼으로 장면을 저장하세요."</string>
+  <string name="ui_favorites_2" formatted="false">"즐겨찾기 (%1$s)"</string>
+  <string name="ui_history_2" formatted="false">"시청 기록 (%1$s)"</string>
+  <string name="ui_mmm_d_eee" formatted="false">"M월 d일 (E)"</string>
+  <string name="ui_watched" formatted="false">"다 봄"</string>
+  <string name="ui_clear_viewing_history_2" formatted="false">"시청 기록 지우기"</string>
+  <string name="ui_watch_later_3" formatted="false">"나중에 보기 (%1$s)"</string>
+  <string name="ui_my_videos_my_library" formatted="false">"내 영상, 내 라이브러리"</string>
+  <string name="ui_visible_folders_2" formatted="false">"표시 폴더 · %1$s"</string>
+  <string name="ui_visible_folders_all_folders" formatted="false">"표시 폴더 · 전체 폴더"</string>
+  <string name="ui_theme_folders" formatted="false">"테마 표시 폴더"</string>
+  <string name="ui_all_folders" formatted="false">"전체 폴더"</string>
+  <string name="ui_folder_missing_from_the_current_library" formatted="false">"현재 라이브러리에서 찾을 수 없는 폴더"</string>
+  <string name="ui_scan_videos_on_your_device_or_network_to" formatted="false">"기기나 네트워크에서 영상을 스캔하면 폴더를 선택할 수 있습니다."</string>
+  <string name="ui_selected" formatted="false">"선택됨"</string>
+  <string name="ui_enlarge_preview" formatted="false">"%1$s 미리보기 크게 보기"</string>
+  <string name="ui_preview" formatted="false">"%1$s 미리보기"</string>
+  <string name="ui_continue_watching_3" formatted="false">"이어서 볼 작품"</string>
+  <string name="ui_recently_added_2" formatted="false">"최근 추가한 작품"</string>
+  <string name="ui_library_titles" formatted="false">"내 라이브러리 작품"</string>
+  <string name="ui_screen_preview" formatted="false">"%1$s 화면 예시"</string>
+  <string name="ui_christmas_theater" formatted="false">"크리스마스 상영관"</string>
+  <string name="ui_no_videos_found_on_this_device" formatted="false">"기기에서 찾은 영상이 없습니다."</string>
+  <string name="ui_no_favorite_videos_yet" formatted="false">"즐겨찾기에 추가한 영상이 없습니다."</string>
+  <string name="ui_from_the_beginning" formatted="false">"처음부터"</string>
+  <string name="ui_left" formatted="false">"%1$s 남음"</string>
+  <string name="ui_less_than_a_minute_left" formatted="false">"1분 미만 남음"</string>
+  <string name="ui_my_watchlist" formatted="false">"내 상영 목록"</string>
+  <string name="ui_titles_3" formatted="false">"%1$s편"</string>
+  <string name="ui_explore_titles_2" formatted="false">"작품 찾아보기"</string>
+  <string name="ui_close_title_details" formatted="false">"작품 상세 닫기"</string>
+  <string name="ui_continue_watching_from_your_library" formatted="false">"내 라이브러리에서 이어서 보세요"</string>
+  <string name="ui_change_filter" formatted="false">"필터 변경"</string>
+  <string name="ui_playback_options" formatted="false">"재생 옵션"</string>
+  <string name="ui_view_on_watchmong" formatted="false">"왓치몽에서 보기"</string>
+  <string name="ui_title_details_reviews_and_streaming_services" formatted="false">"작품 정보 · 리뷰 · 볼 수 있는 OTT"</string>
+  <string name="ui_open" formatted="false">"열기 ›"</string>
+  <string name="ui_view_all_2" formatted="false">"전체 보기"</string>
+  <string name="ui_watchmong_tv" formatted="false">"왓치몽 TV"</string>
+  <string name="ui_sources" formatted="false">"소스"</string>
+  <string name="ui_back_2" formatted="false">"‹ 뒤로가기"</string>
+  <string name="ui_watchmong_2" formatted="false">"왓치몽 · %1$s"</string>
+  <string name="ui_choose_a_video_or_connect_your_nas" formatted="false">"재생할 영상을 선택하거나 NAS를 연결해 주세요"</string>
+  <string name="ui_open_library_or_sources_on_the_left_to" formatted="false">"왼쪽 메뉴에서 라이브러리 또는 소스로 이동해 영상을 불러올 수 있습니다."</string>
+  <string name="ui_play_3" formatted="false">"▶ 재생"</string>
+  <string name="ui_connect_a_source" formatted="false">"소스 연결"</string>
+  <string name="ui_details" formatted="false">"상세정보"</string>
+  <string name="ui_video_file_or_youtube_url" formatted="false">"영상 파일 또는 유튜브 URL"</string>
+  <string name="ui_couldn_t_open_the_youtube_link" formatted="false">"유튜브 링크를 열 수 없습니다."</string>
+  <string name="ui_save_offline_in_youtube" formatted="false">"유튜브에서 오프라인 저장"</string>
+  <string name="ui_couldn_t_open_youtube_studio" formatted="false">"유튜브 스튜디오를 열 수 없습니다."</string>
+  <string name="ui_save_my_video_youtube_studio" formatted="false">"내 영상 파일 저장 · YouTube Studio"</string>
+  <string name="ui_use_youtube_s_download_feature_for_offline_viewing" formatted="false">"오프라인 저장은 유튜브의 다운로드 기능을 사용합니다. 직접 올린 영상은 YouTube Studio의 콘텐츠 메뉴에서 파일로 저장할 수 있습니다."</string>
+  <string name="ui_download_started" formatted="false">"다운로드를 시작했습니다."</string>
+  <string name="ui_couldn_t_start_download" formatted="false">"다운로드를 시작할 수 없습니다."</string>
+  <string name="ui_download_file" formatted="false">"파일 다운로드"</string>
+  <string name="ui_open_in_youtube" formatted="false">"유튜브에서 열기"</string>
+  <string name="ui_my_watchmong_account" formatted="false">"내 왓치몽 정보"</string>
+  <string name="ui_your_personal_information_is_available_only_when_you" formatted="false">"개인 정보는 로그인한 본인 계정으로만 조회됩니다."</string>
+  <string name="ui_sign_in_to_watchmong_2" formatted="false">"왓치몽 계정 로그인 필요"</string>
+  <string name="ui_sign_in_to_your_watchmong_account_to_see" formatted="false">"프로필·프리미엄·포인트·출석·OTT 구독·OTT 파티·내 활동·알림은 본인 왓치몽 계정으로 로그인해야 표시됩니다."</string>
+  <string name="ui_signed_in_account" formatted="false">"로그인 계정"</string>
+  <string name="ui_sign_out" formatted="false">"로그아웃"</string>
+  <string name="ui_loading_your_account_from_watchmong_com" formatted="false">"watchmong.com에서 내 정보를 불러오는 중..."</string>
+  <string name="ui_view_my_account_on_watchmong_com" formatted="false">"watchmong.com 마이페이지에서 보기 ↗"</string>
+  <string name="ui_1_profile" formatted="false">"1. 프로필"</string>
+  <string name="ui_tier" formatted="false">"등급: %1$s"</string>
+  <string name="ui_badges" formatted="false">"보유 뱃지: %1$s"</string>
+  <string name="ui_2_premium" formatted="false">"2. 프리미엄"</string>
+  <string name="ui_premium_active_expires_days_left" formatted="false">"프리미엄 이용 중 · 만료일 %1$s (남은 일수 %2$s일)"</string>
+  <string name="ui_expires_soon_renew_on_watchmong" formatted="false">"만료 임박 — 왓치몽에서 연장하기 ↗"</string>
+  <string name="ui_basic_membership" formatted="false">"베이직 등급 이용 중"</string>
+  <string name="ui_3_points" formatted="false">"3. 포인트"</string>
+  <string name="ui_points_d_p" formatted="false">"보유 포인트: %,d P"</string>
+  <string name="ui_4_check_in" formatted="false">"4. 출석"</string>
+  <string name="ui_today_days_in_a_row_days_this_month" formatted="false">"오늘 출석: %1$s · 연속 %2$s일 · 이번 달 %3$s/%4$s일"</string>
+  <string name="ui_complete" formatted="false">"완료"</string>
+  <string name="ui_incomplete" formatted="false">"미완료"</string>
+  <string name="ui_5_streaming_subscriptions_monthly_total_d" formatted="false">"5. OTT 구독 (월 합계 %,d원)"</string>
+  <string name="ui_no_subscriptions_registered" formatted="false">"등록된 OTT 구독이 없습니다."</string>
+  <string name="ui_d_month" formatted="false">"%,d원/월"</string>
+  <string name="ui_billed_on_day_of_each_month_next_payment" formatted="false">"결제일 매월 %1$s일 · 다음 결제일 %2$s"</string>
+  <string name="ui_6_streaming_parties" formatted="false">"6. OTT 파티"</string>
+  <string name="ui_no_active_parties_or_listings" formatted="false">"참여 중이거나 판매 중인 OTT 파티가 없습니다."</string>
+  <string name="ui_7_my_activity" formatted="false">"7. 내 활동"</string>
+  <string name="ui_posts_comments" formatted="false">"내 게시글 %1$s개 · 내 댓글 %2$s개"</string>
+  <string name="ui_my_reviews" formatted="false">"내가 쓴 리뷰"</string>
+  <string name="ui_my_posts" formatted="false">"내 게시글"</string>
+  <string name="ui_8_notifications" formatted="false">"8. 알림"</string>
+  <string name="ui_unread_messages_unread_notifications_total" formatted="false">"안 읽은 쪽지 %1$s건 · 안 읽은 알림 %2$s건 (총 %3$s건)"</string>
+  <string name="ui_points_leaderboard_anonymous_excludes_admins" formatted="false">"포인트 랭킹 (익명 마스킹 · 관리자 제외)"</string>
+  <string name="ui_rank_with_name" formatted="false">"%1$s위  %2$s"</string>
+  <string name="ui_couldn_t_open_the_title_url" formatted="false">"작품 주소를 열 수 없습니다."</string>
+  <string name="ui_couldn_t_open_the_watchmong_page" formatted="false">"왓치몽 페이지를 열 수 없습니다."</string>
+  <string name="ui_open_in_browser" formatted="false">"브라우저에서 열기"</string>
+  <string name="ui_couldn_t_save_this_title_match" formatted="false">"작품 연결을 저장하지 못했습니다."</string>
+  <string name="ui_title_or_watchmong_url" formatted="false">"작품 제목 또는 왓치몽 작품 주소"</string>
+  <string name="ui_loading" formatted="false">"불러오는 중…"</string>
+  <string name="ui_enter_the_detail_url_of_a_watchmong_movie" formatted="false">"왓치몽 영화 또는 TV 작품의 상세 주소를 입력해 주세요."</string>
+  <string name="ui_no_matching_titles" formatted="false">"일치하는 작품이 없습니다."</string>
+  <string name="ui_link_url" formatted="false">"주소 연결"</string>
+  <string name="ui_couldn_t_keep_access_to_the_selected_folder" formatted="false">"선택한 폴더에 대한 접근을 저장할 수 없습니다."</string>
+  <string name="ui_couldn_t_disconnect_the_folder" formatted="false">"폴더 연결을 해제하지 못했습니다."</string>
+  <string name="ui_couldn_t_read_the_file_share_it_again" formatted="false">"파일을 읽을 수 없습니다. 원래 앱에서 파일을 다시 공유해 주세요."</string>
+  <string name="ui_some_files_couldn_t_be_read" formatted="false">"일부 파일을 읽을 수 없습니다."</string>
+  <string name="ui_enter_a_server_address" formatted="false">"서버 주소를 입력해 주세요."</string>
+  <string name="ui_couldn_t_save_the_network_connection" formatted="false">"네트워크 연결을 저장하지 못했습니다."</string>
+  <string name="ui_couldn_t_save_the_theme" formatted="false">"테마를 저장하지 못했습니다."</string>
+  <string name="ui_couldn_t_save_the_theme_folder" formatted="false">"테마 폴더를 저장하지 못했습니다."</string>
+  <string name="ui_refreshing_local_and_network_libraries" formatted="false">"로컬 및 네트워크 라이브러리를 새로고침합니다."</string>
+  <string name="ui_couldn_t_connect_to_watchmong" formatted="false">"왓치몽 서버 연결 실패"</string>
+  <string name="ui_saved_settings_for" formatted="false">"%1$s 설정을 저장했습니다."</string>
+  <string name="ui_settings_reset_to_defaults" formatted="false">"설정을 기본값으로 초기화했습니다."</string>
+  <string name="ui_saved_network_server_not_found" formatted="false">"저장된 네트워크 서버를 찾을 수 없습니다."</string>
+  <string name="ui_couldn_t_browse_folder" formatted="false">"폴더 탐색 중 오류: %1$s"</string>
+  <string name="ui_tv_series" formatted="false">"드라마"</string>
+  <string name="ui_scanning" formatted="false">"스캔 중..."</string>
+  <string name="ui_some_folders_are_inaccessible" formatted="false">"일부 폴더 접근 제한"</string>
+  <string name="ui_indexing_complete" formatted="false">"색인 완료"</string>
+  <string name="ui_loaded_videos_from" formatted="false">"%1$s에서 영상 %2$s개를 불러왔습니다."</string>
+  <string name="ui_save_failed" formatted="false">"저장 실패"</string>
+  <string name="ui_couldn_t_save_scan_results_for" formatted="false">"%1$s의 스캔 결과를 저장하지 못했습니다."</string>
+  <string name="ui_connection_failed" formatted="false">"연결 실패"</string>
+  <string name="ui_couldn_t_connect_to" formatted="false">"%1$s 연결 실패: %2$s"</string>
+  <string name="ui_wi_fi_disconnected" formatted="false">"Wi-Fi 미연결"</string>
+  <string name="ui_no_watchmong_title_matches_this_file_name" formatted="false">"파일명과 일치하는 왓치몽 작품을 찾지 못했습니다."</string>
+  <string name="ui_couldn_t_load_title_information_from_watchmong" formatted="false">"왓치몽 작품 정보를 가져오지 못했습니다."</string>
+  <string name="ui_title_metadata_cache_cleared" formatted="false">"작품 인식 메타데이터 캐시를 초기화했습니다."</string>
+  <string name="ui_viewing_history_cleared" formatted="false">"시청 기록을 모두 지웠습니다."</string>
+  <string name="ui_series_not_found_on_watchmong" formatted="false">"왓치몽에서 이 시리즈를 찾지 못했습니다."</string>
+  <string name="ui_couldn_t_apply_subtitles" formatted="false">"자막 적용 실패 %1$s"</string>
+  <string name="ui_applied_2" formatted="false">"%1$s 적용됨 (%2$s)"</string>
+  <string name="ui_couldn_t_read_subtitles" formatted="false">"자막 읽기 실패"</string>
+  <string name="ui_network_source_missing" formatted="false">"네트워크 소스 없음"</string>
+  <string name="ui_subtitle_path_missing" formatted="false">"자막 경로 없음"</string>
+  <string name="ui_manually_selected" formatted="false">"직접 선택"</string>
+  <string name="ui_device_file" formatted="false">"기기 파일"</string>
+  <string name="ui_searching_for" formatted="false">"'%1$s' (%2$s) 검색 중..."</string>
+  <string name="ui_no_results_for_try_an_english_title_or" formatted="false">"'%1$s' (%2$s) 검색 결과가 없습니다. 영문 제목이나 짧은 키워드로 검색해 보세요."</string>
+  <string name="ui_results_for" formatted="false">"'%1$s' 검색 결과 %2$s개"</string>
+  <string name="ui_search_error" formatted="false">"검색 오류"</string>
+  <string name="ui_downloading_2" formatted="false">"%1$s 받는 중..."</string>
+  <string name="ui_signed_in_to_opensubtitles" formatted="false">"OpenSubtitles 계정에 로그인되었습니다."</string>
+  <string name="ui_sign_in_failed" formatted="false">"로그인 실패: %1$s"</string>
+  <string name="ui_couldn_t_load_account_details" formatted="false">"내 정보 조회 실패"</string>
+  <string name="ui_watchmong_account_linked" formatted="false">"왓치몽 계정이 연결되었습니다."</string>
+  <string name="ui_watchmong_sign_in_failed" formatted="false">"왓치몽 로그인 실패: %1$s"</string>
+  <string name="ui_watchmong_account_unlinked" formatted="false">"왓치몽 계정 연동을 해제했습니다."</string>
+  <string name="ui_sync_failed" formatted="false">"동기화 실패: %1$s"</string>
+  <string name="ui_signed_out_of_opensubtitles" formatted="false">"OpenSubtitles 로그아웃 완료"</string>
+  <string name="ui_watchmong_requires_browser_verification_the_app_couldn_t" formatted="false">"왓치몽 서버에 브라우저 접속 확인 화면이 표시됩니다. 앱에서 작품 정보를 가져올 수 없습니다."</string>
+  <string name="ui_watchmong_redirected_the_api_request_to_its_mobile" formatted="false">"왓치몽 서버가 작품 API 요청을 모바일 웹으로 연결했습니다."</string>
+  <string name="ui_watchmong_rejected_app_authentication_http_401" formatted="false">"왓치몽 서버가 앱 인증을 거부했습니다 (HTTP 401)."</string>
+  <string name="ui_watchmong_denied_access_http_403" formatted="false">"왓치몽 서버가 앱 접근을 거부했습니다 (HTTP 403)."</string>
+  <string name="ui_the_watchmong_api_response_wasn_t_json" formatted="false">"왓치몽 작품 API가 JSON 응답을 반환하지 않았습니다."</string>
+  <string name="ui_watchmong_s_request_limit_was_reached_try_again" formatted="false">"왓치몽 서버의 조회 한도에 도달했습니다. 잠시 후 다시 시도하세요."</string>
+  <string name="ui_watchmong_returned_a_server_error" formatted="false">"왓치몽 서버에서 오류가 발생했습니다."</string>
+  <string name="ui_watchmong_timed_out_refresh_to_try_again" formatted="false">"왓치몽 서버 응답이 지연됐습니다. 새로고침으로 다시 시도하세요."</string>
+  <string name="ui_couldn_t_find_the_watchmong_server_check_your" formatted="false">"왓치몽 서버 주소를 찾지 못했습니다. 인터넷 연결을 확인해 주세요."</string>
+  <string name="ui_couldn_t_establish_a_secure_connection_to_watchmong" formatted="false">"왓치몽에 보안 연결을 설정하지 못했습니다. 기기의 날짜와 인터넷 연결을 확인해 주세요."</string>
+  <string name="ui_couldn_t_load_data_from_watchmong_refresh_to" formatted="false">"왓치몽 서버에서 데이터를 가져오지 못했습니다. 새로고침으로 다시 시도하세요."</string>
+  <string name="ui_new_on_streaming" formatted="false">"OTT 신작"</string>
+  <string name="ui_watchmong_didn_t_return_the_title_search_results" formatted="false">"왓치몽이 작품 검색 결과 페이지로 연결하지 않았습니다."</string>
+  <string name="ui_trending_movies_2" formatted="false">"트렌딩 영화"</string>
+  <string name="ui_trending_tv_2" formatted="false">"트렌딩 TV"</string>
+  <string name="ui_now_playing_3" formatted="false">"현재 상영작"</string>
+  <string name="ui_coming_soon_2" formatted="false">"개봉 예정"</string>
+  <string name="ui_korean_tv" formatted="false">"한국 드라마"</string>
+  <string name="ui_top_rated_tv_2" formatted="false">"최고 평점 TV"</string>
+  <string name="ui_popular_by_streaming_service_2" formatted="false">"OTT 플랫폼별 인기"</string>
+  <string name="ui_member_reviews_2" formatted="false">"회원리뷰"</string>
+  <string name="ui_announcements_2" formatted="false">"공지사항"</string>
+  <string name="ui_introductions_2" formatted="false">"가입인사"</string>
+  <string name="ui_general_discussion_2" formatted="false">"자유게시판"</string>
+  <string name="ui_gallery_2" formatted="false">"갤러리"</string>
+  <string name="ui_questions_and_answers_2" formatted="false">"질문답변"</string>
+  <string name="ui_community" formatted="false">"커뮤니티"</string>
+  <string name="ui_rank_number" formatted="false">"%1$s위"</string>
+  <string name="ui_total" formatted="false">"누적 %1$s"</string>
+  <string name="ui_watchmong_website_returned_http" formatted="false">"왓치몽 웹 페이지 응답: HTTP %1$s"</string>
+  <string name="ui_couldn_t_connect_to_the_watchmong_website" formatted="false">"왓치몽 웹 페이지에 연결하지 못했습니다."</string>
+  <string name="ui_popular_in_korea" formatted="false">"한국 인기"</string>
+  <string name="ui_missing_smb_source_id" formatted="false">"SMB 소스 ID 없음"</string>
+  <string name="ui_smb_source_not_found" formatted="false">"SMB 소스를 찾을 수 없음"</string>
+  <string name="ui_missing_smb_path" formatted="false">"SMB 경로 없음"</string>
+  <string name="ui_missing_smb_share_name" formatted="false">"SMB 공유 이름 없음"</string>
+  <string name="ui_smb_streaming_failed" formatted="false">"SMB 스트리밍 실패: %1$s"</string>
+  <string name="ui_missing_ftp_source" formatted="false">"FTP 소스 없음"</string>
+  <string name="ui_missing_ftp_path" formatted="false">"FTP 경로 없음"</string>
+  <string name="ui_check_the_ftp_server_type" formatted="false">"FTP 서버 유형을 확인해 주세요."</string>
+  <string name="ui_ftp_sign_in_failed" formatted="false">"FTP 로그인 실패"</string>
+  <string name="ui_couldn_t_open_ftp_stream" formatted="false">"FTP 스트림 열기 실패"</string>
+  <string name="ui_ftp_streaming_failed" formatted="false">"FTP 스트리밍 실패: %1$s"</string>
+  <string name="ui_missing_sftp_source" formatted="false">"SFTP 소스 없음"</string>
+  <string name="ui_missing_sftp_path" formatted="false">"SFTP 경로 없음"</string>
+  <string name="ui_sftp_streaming_failed" formatted="false">"SFTP 스트리밍 실패: %1$s"</string>
+  <string name="ui_urls_containing_login_credentials_can_t_be_used" formatted="false">"로그인 정보가 포함된 주소는 사용할 수 없습니다."</string>
+  <string name="ui_missing_webdav_source" formatted="false">"WebDAV 소스 없음"</string>
+  <string name="ui_check_the_webdav_server_type" formatted="false">"WebDAV 서버 유형을 확인해 주세요."</string>
+  <string name="ui_remove_login_credentials_from_the_url" formatted="false">"주소에 포함된 로그인 정보를 제거해 주세요."</string>
+  <string name="ui_choose_ftps_or_https_webdav_to_use_a" formatted="false">"아이디와 비밀번호를 사용하려면 FTPS 또는 WebDAVS(HTTPS)를 선택해 주세요."</string>
+  <string name="ui_edit_the_server_and_enter_the_ssh_key" formatted="false">"서버 편집에서 NAS 관리자가 제공한 SSH 서버 키 지문(SHA256)을 입력해 주세요."</string>
+  <string name="ui_check_the_sftp_server_type" formatted="false">"SFTP 서버 유형을 확인해 주세요."</string>
+  <string name="ui_edit_the_sftp_server_to_register_its_ssh" formatted="false">"SFTP 서버 편집에서 SSH 키 지문을 등록해 주세요."</string>
+  <string name="ui_same_folder" formatted="false">"%1$s (같은 폴더)"</string>
+  <string name="ui_no_readable_smb_shares" formatted="false">"읽을 수 있는 SMB 공유 폴더가 없습니다."</string>
+  <string name="ui_couldn_t_list_ftp_folder" formatted="false">"FTP 폴더 조회 실패 (%1$s)"</string>
+  <string name="ui_url_stream" formatted="false">"URL 스트림 · %1$s"</string>
+  <string name="ui_no_accessible_shares_on_nas_edit_the_server" formatted="false">"NAS(%1$s:%2$s)에서 접근 가능한 실제 공유 폴더를 찾지 못했습니다. '서버 편집'에서 NAS 아이디·비밀번호와 공유 폴더 이름을 입력해 주세요."</string>
+  <string name="ui_port_is_for_upnp_dlna_edit_the_server" formatted="false">"포트 %1$s은 UPnP/DLNA 포트입니다. '서버 편집'에서 프로토콜을 UPnP/DLNA로 변경하거나 SMB 포트 445로 수정해 주세요."</string>
+  <string name="ui_share_not_found_check_its_name_in_edit" formatted="false">"공유 폴더 '%1$s'을(를) 찾을 수 없습니다. '서버 편집'에서 정확한 공유 폴더명을 입력해 주세요."</string>
+  <string name="ui_sign_in_failed_check_the_nas_username_and" formatted="false">"로그인 실패: '서버 편집'에서 NAS 아이디·비밀번호를 확인해 주세요."</string>
+  <string name="ui_smb_connection_refused_or_timed_out_check_port" formatted="false">"SMB 연결이 거부되거나 시간 초과되었습니다(%1$s:%2$s). '서버 편집'에서 포트(445), 공유 폴더명, 아이디·비밀번호 또는 SMB 버전을 확인해 주세요."</string>
+  <string name="ui_smb_browse_error" formatted="false">"SMB 탐색 오류(%1$s:%2$s/%3$s): %4$s"</string>
+  <string name="ui_couldn_t_read_the_ftp_folder_check_the" formatted="false">"FTP 폴더를 읽을 수 없습니다. 경로와 권한을 확인해 주세요."</string>
+  <string name="ui_webdav_connection_failed_http" formatted="false">"WebDAV 연결 실패 (HTTP %1$s)"</string>
+  <string name="ui_this_upnp_device_has_no_contentdirectory_service" formatted="false">"이 UPnP 기기는 ContentDirectory를 제공하지 않습니다."</string>
+  <string name="ui_missing_upnp_control_url" formatted="false">"UPnP 제어 주소가 없습니다."</string>
+  <string name="ui_invalid_upnp_control_url" formatted="false">"UPnP 제어 주소를 해석할 수 없습니다."</string>
+  <string name="ui_upnp_dlna_server" formatted="false">"UPnP/DLNA 서버"</string>
+  <string name="ui_couldn_t_read_the_upnp_device_description_reconnect" formatted="false">"UPnP 기기 설명을 읽지 못했습니다. 검색 결과의 UPnP 항목을 다시 연결하거나 설명 XML 주소를 확인하세요."</string>
+  <string name="ui_the_upnp_server_returned_no_folder_listing" formatted="false">"UPnP 서버가 폴더 조회 결과를 반환하지 않았습니다."</string>
+  <string name="ui_this_upnp_server_exposes_no_storage_folders_check" formatted="false">"이 UPnP 서버가 저장소 폴더를 공개하지 않습니다. NAS의 DLNA 공유 폴더 설정을 확인하거나 FTP·SMB로 연결하세요."</string>
+  <string name="ui_music" formatted="false">"음악"</string>
+  <string name="ui_photos" formatted="false">"사진"</string>
+  <string name="ui_recently_added_3" formatted="false">"최근 추가된 항목"</string>
+  <string name="ui_all_videos" formatted="false">"모든 동영상"</string>
+  <string name="ui_all_videos_2" formatted="false">"전체 동영상"</string>
+  <string name="ui_all_videos_3" formatted="false">"모든 비디오"</string>
+  <string name="ui_year" formatted="false">"연도"</string>
+  <string name="ui_playlists" formatted="false">"재생 목록"</string>
+  <string name="ui_upnp_server_returned_http" formatted="false">"UPnP 서버 응답 HTTP %1$s"</string>
+  <string name="ui_upnp_response_exceeds_the_size_limit" formatted="false">"UPnP 응답 크기를 초과했습니다."</string>
+  <string name="ui_video_folder" formatted="false">"동영상 폴더"</string>
+  <string name="ui_video_2" formatted="false">"동영상"</string>
+  <string name="ui_opensubtitles_changed_its_api_address_request_stopped" formatted="false">"OpenSubtitles API 주소가 변경되어 요청을 중단했습니다."</string>
+  <string name="ui_missing_opensubtitles_api_key" formatted="false">"OpenSubtitles API 키가 없습니다."</string>
+  <string name="ui_japanese" formatted="false">"일본어"</string>
+  <string name="ui_other" formatted="false">"기타"</string>
+  <string name="ui_download_failed_http" formatted="false">"다운로드 실패 (HTTP %1$s)"</string>
+  <string name="ui_empty_subtitle_file" formatted="false">"빈 자막 파일"</string>
+  <string name="ui_invalid_api_key_or_opensubtitles_login_401" formatted="false">"API 키 또는 OpenSubtitles 로그인 정보가 올바르지 않습니다. (401)"</string>
+  <string name="ui_opensubtitles_denied_search_access_403" formatted="false">"OpenSubtitles가 앱의 검색 권한을 거부했습니다. (403)"</string>
+  <string name="ui_daily_download_limit_reached_check_your_sign_in" formatted="false">"일일 다운로드 한도에 도달했습니다. 설정에서 계정 로그인을 확인하세요. (406)"</string>
+  <string name="ui_too_many_requests_try_again_later_429" formatted="false">"요청이 너무 많습니다. 잠시 후 다시 시도하세요. (429)"</string>
+  <string name="ui_opensubtitles_is_busy_try_again_later_503" formatted="false">"OpenSubtitles 서버가 혼잡합니다. 잠시 후 다시 시도하세요. (503)"</string>
+  <string name="ui_opensubtitles_error_http" formatted="false">"OpenSubtitles 오류 (HTTP %1$s)"</string>
+  <string name="ui_basic" formatted="false">"베이직"</string>
+  <string name="ui_joined" formatted="false">"참여"</string>
+  <string name="ui_watchmong_authentication_failed_http" formatted="false">"왓치몽 서버 인증에 실패했습니다 (HTTP %1$s)."</string>
+  <string name="ui_watchmong_didn_t_send_a_sign_in_token" formatted="false">"왓치몽 서버에서 로그인 토큰을 받지 못했습니다."</string>
+  <string name="ui_couldn_t_confirm_watchmong_account_details" formatted="false">"왓치몽 서버에서 계정 정보를 확인하지 못했습니다."</string>
+  <string name="ui_watchmong_sync_failed_http" formatted="false">"왓치몽 서버 동기화에 실패했습니다 (HTTP %1$s)."</string>
+  <string name="ui_watchmong_didn_t_confirm_sync_completion" formatted="false">"왓치몽 서버에서 동기화 완료 응답을 받지 못했습니다."</string>
+  <string name="ui_synced_history_entries_with_watchmong" formatted="false">"왓치몽 계정과 시청 기록 %1$s건을 동기화했습니다."</string>
+  <string name="ui_administrator" formatted="false">"관리자"</string>
+  <string name="ui_same_folder_as_video" formatted="false">"영상과 같은 폴더"</string>
+  <string name="ui_invalid_saved_credentials" formatted="false">"저장된 인증정보 형식 오류"</string>
+  <string name="ui_the_device_credential_key_is_unavailable" formatted="false">"기기의 인증정보 보호 키를 사용할 수 없습니다."</string>
+  <string name="ui_couldn_t_verify_the_requested_season" formatted="false">"요청한 시즌을 확인할 수 없습니다."</string>
+  <string name="ui_smb_server" formatted="false">"SMB 서버 (%1$s)"</string>
+  <string name="ui_response_on_port" formatted="false">"포트 %1$s 응답"</string>
+  <string name="ui_ftp_server" formatted="false">"FTP 서버 (%1$s)"</string>
+  <string name="ui_response_on_port_21" formatted="false">"포트 21 응답"</string>
+  <string name="ui_discovered_via_mdns" formatted="false">"mDNS 발견"</string>
+  <string name="ui_upnp_dlna_server_2" formatted="false">"UPnP/DLNA 서버 (%1$s)"</string>
+  <string name="ui_video_folder_2" formatted="false">"영상 폴더"</string>
+  <string name="ui_this_device_2" formatted="false">"이 기기 · "</string>
+  <string name="ui_this_device_open_file" formatted="false">"이 기기 · 파일 열기"</string>
+  <string name="ui_app_language" formatted="false">"앱 언어"</string>
+  <string name="ui_party_price" formatted="false">"[%1$s] %2$s · %3$s원 · %4$s %5$s"</string>
+  <string name="ui_duration_hours">"%1$d시간 %2$d분"</string>
+  <string name="ui_duration_minutes">"%1$d분"</string>
+  <string name="ui_title_count">"작품 %1$d개"</string>
+  <string name="ui_audio_output">"HDMI 패스스루 · Chromecast · 실험실"</string>
+  <string name="ui_hdmi_output">"HDMI 패스스루"</string>
+  <string name="ui_chromecast_output">"Chromecast 패스스루"</string>
+  <string name="ui_wireless_cast_title" formatted="false">"무선 기기 연결"</string>
+  <string name="ui_wireless_cast_rescan" formatted="false">"기기 다시 검색"</string>
+  <string name="ui_wireless_cast_devices_header" formatted="false">"Chromecast · DLNA TV"</string>
+  <string name="ui_wireless_cast_scanning" formatted="false">"같은 Wi-Fi의 Chromecast 및 DLNA TV를 찾는 중..."</string>
+  <string name="ui_wireless_cast_empty" formatted="false">"검색된 무선 기기가 없습니다. 휴대폰과 TV/Chromecast가 같은 Wi-Fi에 연결되어 있는지 확인한 뒤 새로고침해 보세요."</string>
+  <string name="ui_wireless_cast_connecting" formatted="false">"무선 기기에 연결하는 중..."</string>
+  <string name="ui_wireless_cast_connect" formatted="false">"연결"</string>
+  <string name="ui_wireless_cast_connected" formatted="false">"연결됨"</string>
+  <string name="ui_wireless_cast_disconnect" formatted="false">"연결 해제"</string>
+  <string name="ui_watchmong_cast_heading" formatted="false">"출연"</string>
+  <string name="ui_library_edit_list" formatted="false">"목록 편집"</string>
+  <string name="ui_library_done" formatted="false">"완료"</string>
+  <string name="ui_library_select_all" formatted="false">"전체 선택"</string>
+  <string name="ui_library_clear_selection" formatted="false">"선택 해제"</string>
+  <string name="ui_library_selected_count">"%1$d개 선택됨"</string>
+  <string name="ui_library_delete_selected" formatted="false">"선택 삭제"</string>
+  <string name="ui_library_delete_all" formatted="false">"전체 삭제"</string>
+  <string name="ui_library_delete_item_title" formatted="false">"라이브러리에서 삭제할까요?"</string>
+  <string name="ui_library_delete_item_message">"‘%1$s’ 항목을 라이브러리 목록에서 제거합니다. 원본 파일은 삭제되지 않습니다."</string>
+  <string name="ui_library_delete_many_title" formatted="false">"선택한 항목을 삭제할까요?"</string>
+  <string name="ui_library_delete_many_message">"선택한 %1$d개 항목을 라이브러리 목록에서 제거합니다. 원본 파일은 삭제되지 않습니다."</string>
+  <string name="ui_library_delete_recent_title" formatted="false">"최근 추가 목록을 비울까요?"</string>
+  <string name="ui_library_delete_recent_message">"표시 중인 최근 추가 %1$d개 항목을 라이브러리 목록에서 제거합니다. 원본 파일은 삭제되지 않습니다."</string>
+  <string name="ui_library_restore_hidden">"삭제 복원 (%1$d)"</string>
+  <string name="ui_library_removed_banner">"%1$d개 항목을 라이브러리에서 삭제했습니다."</string>
+  <string name="ui_library_restored_banner" formatted="false">"삭제된 라이브러리 항목을 복원했습니다."</string>
+</resources>

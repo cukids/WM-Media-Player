@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Local LAN NAS/UPnP/DLNA/WebDAV servers use arbitrary private IPs (e.g. 192.168.x.x),
+         which Android's domain-config cannot match by CIDR. Application-layer checks in
+         NetworkAuthentication restrict credentialed plaintext to private LAN hosts. -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <!-- Enforce HTTPS-only for external app API domains. -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">watchmong.com</domain>
+        <domain includeSubdomains="true">opensubtitles.com</domain>
+    </domain-config>
+</network-security-config>

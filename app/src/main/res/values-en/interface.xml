@@ -1,0 +1,816 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="ui_enable_moments_in_settings_labs_then_open_this" formatted="false">"Enable Moments in Settings → Labs, then open this again."</string>
+  <string name="ui_share_a_video_an_audio_file_or_a" formatted="false">"Share a video, an audio file, or a video URL."</string>
+  <string name="ui_check_that_the_file_name_and_size_match" formatted="false">"Check that the file name and size match the original."</string>
+  <string name="ui_home" formatted="false">"Home"</string>
+  <string name="ui_library" formatted="false">"Library"</string>
+  <string name="ui_network" formatted="false">"Network"</string>
+  <string name="ui_playlist" formatted="false">"Playlist"</string>
+  <string name="ui_settings" formatted="false">"Settings"</string>
+  <string name="ui_ftps_secure_ftp" formatted="false">"FTPS (secure FTP)"</string>
+  <string name="ui_stream_url" formatted="false">"Stream URL"</string>
+  <string name="ui_automatic_smb2_3" formatted="false">"Automatic (SMB2/3)"</string>
+  <string name="ui_low_15_seconds" formatted="false">"Low (15 seconds)"</string>
+  <string name="ui_medium_30_seconds" formatted="false">"Medium (30 seconds)"</string>
+  <string name="ui_high_60_seconds" formatted="false">"High (60 seconds)"</string>
+  <string name="ui_movie" formatted="false">"Movie"</string>
+  <string name="ui_dark" formatted="false">"Dark"</string>
+  <string name="ui_light" formatted="false">"Light"</string>
+  <string name="ui_cinema_dark" formatted="false">"Cinema Dark"</string>
+  <string name="ui_poster_gallery" formatted="false">"Poster Gallery"</string>
+  <string name="ui_light_airy" formatted="false">"Light Airy"</string>
+  <string name="ui_minimal_list" formatted="false">"Minimal List"</string>
+  <string name="ui_christmas" formatted="false">"Christmas"</string>
+  <string name="ui_liquid_glass" formatted="false">"Liquid Glass"</string>
+  <string name="ui_midnight_navy" formatted="false">"Midnight Navy"</string>
+  <string name="ui_forest" formatted="false">"Forest"</string>
+  <string name="ui_monochrome" formatted="false">"Monochrome"</string>
+  <string name="ui_sunset_amber" formatted="false">"Sunset Amber"</string>
+  <string name="ui_warm_sand" formatted="false">"Warm Sand"</string>
+  <string name="ui_mist_lavender" formatted="false">"Mist Lavender"</string>
+  <string name="ui_ice_mint" formatted="false">"Ice Mint"</string>
+  <string name="ui_burgundy_rose" formatted="false">"Burgundy Rose"</string>
+  <string name="ui_automatic" formatted="false">"Automatic"</string>
+  <string name="ui_hardware" formatted="false">"Hardware"</string>
+  <string name="ui_software" formatted="false">"Software"</string>
+  <string name="ui_box_office" formatted="false">"Box office"</string>
+  <string name="ui_new_this_week" formatted="false">"🆕 New this week"</string>
+  <string name="ui_latest_community_posts" formatted="false">"💬 Latest community posts"</string>
+  <string name="ui_movies_on_streaming" formatted="false">"🎬 Movies on streaming"</string>
+  <string name="ui_trending_movies" formatted="false">"🔥 Trending movies"</string>
+  <string name="ui_trending_tv" formatted="false">"📺 Trending TV"</string>
+  <string name="ui_now_playing" formatted="false">"🎬 Now playing"</string>
+  <string name="ui_coming_soon" formatted="false">"📅 Coming soon"</string>
+  <string name="ui_top_rated_tv" formatted="false">"🏆 Top-rated TV"</string>
+  <string name="ui_popular_korean_tv" formatted="false">"🇰🇷 Popular Korean TV"</string>
+  <string name="ui_popular_by_streaming_service" formatted="false">"📡 Popular by streaming service"</string>
+  <string name="ui_member_reviews" formatted="false">"⭐ Member reviews"</string>
+  <string name="ui_announcements" formatted="false">"📢 Announcements"</string>
+  <string name="ui_introductions" formatted="false">"👋 Introductions"</string>
+  <string name="ui_general_discussion" formatted="false">"💬 General discussion"</string>
+  <string name="ui_gallery" formatted="false">"🖼️ Gallery"</string>
+  <string name="ui_questions_and_answers" formatted="false">"❓ Questions and answers"</string>
+  <string name="ui_points_leaderboard" formatted="false">"Points leaderboard"</string>
+  <string name="ui_points_shop" formatted="false">"Points shop"</string>
+  <string name="ui_thumbnails" formatted="false">"Thumbnails"</string>
+  <string name="ui_list" formatted="false">"List"</string>
+  <string name="ui_small" formatted="false">"Small"</string>
+  <string name="ui_medium" formatted="false">"Medium"</string>
+  <string name="ui_large" formatted="false">"Large"</string>
+  <string name="ui_original" formatted="false">"Original"</string>
+  <string name="ui_white" formatted="false">"White"</string>
+  <string name="ui_yellow" formatted="false">"Yellow"</string>
+  <string name="ui_sky_blue" formatted="false">"Sky blue"</string>
+  <string name="ui_lime" formatted="false">"Lime"</string>
+  <string name="ui_pink" formatted="false">"Pink"</string>
+  <string name="ui_translucent" formatted="false">"Translucent"</string>
+  <string name="ui_none" formatted="false">"None"</string>
+  <string name="ui_black" formatted="false">"Black"</string>
+  <string name="ui_fit" formatted="false">"Fit"</string>
+  <string name="ui_zoom_to_fill" formatted="false">"Zoom to fill"</string>
+  <string name="ui_stretch" formatted="false">"Stretch"</string>
+  <string name="ui_auto_detect_utf_8_cp949" formatted="false">"Auto-detect (UTF-8 · CP949)"</string>
+  <string name="ui_season_episode" formatted="false">"Season %1$s · Episode %2$s"</string>
+  <string name="ui_season" formatted="false">"Season %1$s"</string>
+  <string name="ui_audio" formatted="false">"Audio"</string>
+  <string name="ui_device_folder" formatted="false">"Device folder"</string>
+  <string name="ui_shared_folder" formatted="false">"Shared folder"</string>
+  <string name="ui_this_device" formatted="false">"This device"</string>
+  <string name="ui_all" formatted="false">"All"</string>
+  <string name="ui_local" formatted="false">"Local"</string>
+  <string name="ui_favorites" formatted="false">"Favorites"</string>
+  <string name="ui_logo" formatted="false">"%1$s logo"</string>
+  <string name="ui_version" formatted="false">"Version"</string>
+  <string name="ui_view_tutorial" formatted="false">"View tutorial"</string>
+  <string name="ui_legal_notices_english" formatted="false">"Legal notices (English)"</string>
+  <string name="ui_email" formatted="false">"Email "</string>
+  <string name="ui_for_support" formatted="false">" for support."</string>
+  <string name="ui_feedback" formatted="false">"Feedback · "</string>
+  <string name="ui_app_data_and_privacy" formatted="false">"App data and privacy"</string>
+  <string name="ui_privacy_policy" formatted="false">"Privacy policy"</string>
+  <string name="ui_close" formatted="false">"Close"</string>
+  <string name="ui_video_codecs" formatted="false">"Video codecs"</string>
+  <string name="ui_supported_resolutions_and_profiles_depend_on_your_device" formatted="false">"Supported resolutions and profiles depend on your device’s decoder."</string>
+  <string name="ui_audio_codecs" formatted="false">"Audio codecs"</string>
+  <string name="ui_file_formats" formatted="false">"File formats"</string>
+  <string name="ui_multichannel_output_depends_on_the_file_and_your" formatted="false">"Multichannel output depends on the file and your connected audio device."</string>
+  <string name="ui_the_app_reads_the_videos_and_folders_you" formatted="false">"The app reads the videos and folders you choose in Android. Viewing history, favorites, settings, folder lists, and subtitles are stored on your device."</string>
+  <string name="ui_to_search_for_titles_and_add_posters_the" formatted="false">"To search for titles and add posters, the app sends titles extracted from file names to Watchmong. Server addresses, folder paths, and video files are excluded. You can manage automatic lookup in Settings → Lists. OpenSubtitles searches use the title, language, episode, and a file hash when available."</string>
+  <string name="ui_network_playback_connects_to_the_server_you_specify" formatted="false">"Network playback connects to the server you specify. Saved credentials are encrypted. Plain FTP and HTTP WebDAV connections use anonymous access."</string>
+  <string name="ui_if_you_have_a_saved_opensubtitles_session_downloads" formatted="false">"If you have a saved OpenSubtitles session, downloads use its token. You can sign out in Settings. To clear viewing history or cached metadata, open Settings → Lists."</string>
+  <string name="ui_privacy_policy_2" formatted="false">"%1$s privacy policy"</string>
+  <string name="ui_choose_folders_and_videos_to_display" formatted="false">"Choose folders and videos to display"</string>
+  <string name="ui_search_library" formatted="false">"Search library"</string>
+  <string name="ui_saved" formatted="false">"Saved"</string>
+  <string name="ui_connect_to_a_server" formatted="false">"Connect to a server"</string>
+  <string name="ui_visible_folders" formatted="false">"Visible folders"</string>
+  <string name="ui_resume" formatted="false">"Resume"</string>
+  <string name="ui_play" formatted="false">"Play"</string>
+  <string name="ui_favorite" formatted="false">"✓ Favorite"</string>
+  <string name="ui_favorite_2" formatted="false">"+ Favorite"</string>
+  <string name="ui_no_videos_to_show" formatted="false">"No videos to show."</string>
+  <string name="ui_open_video_file" formatted="false">"Open video file"</string>
+  <string name="ui_add_video_folder" formatted="false">"Add video folder"</string>
+  <string name="ui_continue_watching" formatted="false">"Continue watching"</string>
+  <string name="ui_view_all" formatted="false">"View all ›"</string>
+  <string name="ui_my_library" formatted="false">"My library"</string>
+  <string name="ui_titles" formatted="false">"%1$s titles ›"</string>
+  <string name="ui_recently_added" formatted="false">"Recently added"</string>
+  <string name="ui_watchmong" formatted="false">"Watchmong"</string>
+  <string name="ui_explore_titles" formatted="false">"Explore titles ›"</string>
+  <string name="ui_continue_watching_2" formatted="false">"Continue watching (%1$s)"</string>
+  <string name="ui_nothing_to_resume_yet_your_position_is_saved" formatted="false">"Nothing to resume yet. Your position is saved when you watch a video."</string>
+  <string name="ui_remove_from_continue_watching" formatted="false">"Remove from Continue watching"</string>
+  <string name="ui_uncategorized" formatted="false">"Uncategorized"</string>
+  <string name="ui_episodes" formatted="false">"%1$s · %2$s episodes"</string>
+  <string name="ui_refresh" formatted="false">"Refresh"</string>
+  <string name="ui_switch_view" formatted="false">"Switch view"</string>
+  <string name="ui_my_library_2" formatted="false">"My library (%1$s)"</string>
+  <string name="ui_search_by_title_or_file_name" formatted="false">"Search by title or file name"</string>
+  <string name="ui_by_title" formatted="false">"By title"</string>
+  <string name="ui_by_folder" formatted="false">"By folder"</string>
+  <string name="ui_by_genre" formatted="false">"By genre"</string>
+  <string name="ui_loading_genres_from_watchmong" formatted="false">"Loading genres from Watchmong…"</string>
+  <string name="ui_reload_genres" formatted="false">"Reload genres"</string>
+  <string name="ui_sort" formatted="false">"Sort"</string>
+  <string name="ui_title" formatted="false">"Title"</string>
+  <string name="ui_newest" formatted="false">"Newest"</string>
+  <string name="ui_file_size" formatted="false">"File size"</string>
+  <string name="ui_duration" formatted="false">"Duration"</string>
+  <string name="ui_no_videos_in_this_genre" formatted="false">"No videos in this genre."</string>
+  <string name="ui_no_indexed_network_videos" formatted="false">"No indexed network videos."</string>
+  <string name="ui_no_videos_in_the_selected_folders" formatted="false">"No videos in the selected folders."</string>
+  <string name="ui_no_videos_to_show_check_your_video_folders" formatted="false">"No videos to show. Check your video folders or network sources in Settings."</string>
+  <string name="ui_couldn_t_load_search_results" formatted="false">"Couldn’t load search results."</string>
+  <string name="ui_my_account" formatted="false">"My account (%1$s)"</string>
+  <string name="ui_my_account_2" formatted="false">"My account"</string>
+  <string name="ui_search" formatted="false">"Search"</string>
+  <string name="ui_search_watchmong" formatted="false">"Search Watchmong"</string>
+  <string name="ui_search_results" formatted="false">"Search results"</string>
+  <string name="ui_clear_search" formatted="false">"Clear search"</string>
+  <string name="ui_show_all_selected_watchmong_sections" formatted="false">"Show all selected Watchmong sections"</string>
+  <string name="ui_no_results_found" formatted="false">"No results found."</string>
+  <string name="ui_nothing_to_show_yet" formatted="false">"Nothing to show yet."</string>
+  <string name="ui_couldn_t_open_the_browser" formatted="false">"Couldn’t open the browser."</string>
+  <string name="ui_title_url_unavailable" formatted="false">"Title URL unavailable"</string>
+  <string name="ui_read_the_original_on_watchmong" formatted="false">"Read the original on Watchmong ↗"</string>
+  <string name="ui_view_details_on_watchmong" formatted="false">"View details on Watchmong ↗"</string>
+  <string name="ui_loading_synopsis_streaming_services_and_reviews" formatted="false">"Loading synopsis, streaming services, and reviews…"</string>
+  <string name="ui_available_on" formatted="false">"Available on: %1$s"</string>
+  <string name="ui_the_synopsis_is_unavailable_here_open_the_title" formatted="false">"The synopsis is unavailable here. Open the title page to read it."</string>
+  <string name="ui_watch_trailer" formatted="false">"▶ Watch trailer"</string>
+  <string name="ui_recent_reviews" formatted="false">"Recent reviews"</string>
+  <string name="ui_loading_titles" formatted="false">"Loading titles…"</string>
+  <string name="ui_loading_more_titles" formatted="false">"Loading more titles…"</string>
+  <string name="ui_try_again" formatted="false">"Try again"</string>
+  <string name="ui_retry_loading_more" formatted="false">"Retry loading more"</string>
+  <string name="ui_refresh_watchmong_details" formatted="false">"Refresh Watchmong details"</string>
+  <string name="ui_synopsis" formatted="false">"Synopsis"</string>
+  <string name="ui_no_synopsis_available" formatted="false">"No synopsis available."</string>
+  <string name="ui_genre" formatted="false">"Genre"</string>
+  <string name="ui_streaming_service" formatted="false">"Streaming service"</string>
+  <string name="ui_file" formatted="false">"File"</string>
+  <string name="ui_location" formatted="false">"Location"</string>
+  <string name="ui_play_2" formatted="false">"Play"</string>
+  <string name="ui_view_details_on_watchmong_2" formatted="false">"View details on Watchmong"</string>
+  <string name="ui_link_a_watchmong_title" formatted="false">"Link a Watchmong title"</string>
+  <string name="ui_in_watch_later" formatted="false">"✓ In Watch later"</string>
+  <string name="ui_watch_later" formatted="false">"+ Watch later"</string>
+  <string name="ui_remove_from_favorites" formatted="false">"★ Remove from favorites"</string>
+  <string name="ui_add_to_favorites" formatted="false">"☆ Add to favorites"</string>
+  <string name="ui_director" formatted="false">"Director · %1$s"</string>
+  <string name="ui_cast" formatted="false">"Cast · %1$s"</string>
+  <string name="ui_couldn_t_load_episode_information_from_watchmong" formatted="false">"Couldn’t load episode information from Watchmong."</string>
+  <string name="ui_close_episodes" formatted="false">"Close episodes"</string>
+  <string name="ui_episode" formatted="false">"Episode %1$s"</string>
+  <string name="ui_now_playing_2" formatted="false">"Now playing"</string>
+  <string name="ui_not_in_your_library" formatted="false">"Not in your library"</string>
+  <string name="ui_select_a_file_to_play" formatted="false">"Select a file to play"</string>
+  <string name="ui_no_synopsis_for_this_episode" formatted="false">"No synopsis for this episode."</string>
+  <string name="ui_no_episodes_to_show_for_this_season" formatted="false">"No episodes to show for this season."</string>
+  <string name="ui_local_and_network_videos" formatted="false">"Local and network videos: %1$s"</string>
+  <string name="ui_videos" formatted="false">"%1$s videos"</string>
+  <string name="ui_no_videos_in_progress" formatted="false">"No videos in progress"</string>
+  <string name="ui_to_resume" formatted="false">"%1$s to resume"</string>
+  <string name="ui_servers_videos" formatted="false">"%1$s servers · %2$s videos"</string>
+  <string name="ui_open_file" formatted="false">"Open file"</string>
+  <string name="ui_videos_2" formatted="false">"%1$s · %2$s videos"</string>
+  <string name="ui_videos_from_the_selected_folder_will_appear_in" formatted="false">"Videos from the selected folder will appear in your library."</string>
+  <string name="ui_choose_folder" formatted="false">"Choose folder"</string>
+  <string name="ui_open_a_file" formatted="false">"Open a file"</string>
+  <string name="ui_recently_watched" formatted="false">"Recently watched"</string>
+  <string name="ui_remove_from_favorites_2" formatted="false">"Remove from favorites"</string>
+  <string name="ui_add_to_favorites_2" formatted="false">"Add to favorites"</string>
+  <string name="ui_close_playback_options" formatted="false">"Close playback options"</string>
+  <string name="ui_view_synopsis" formatted="false">"View synopsis"</string>
+  <string name="ui_go_back" formatted="false">"Go back"</string>
+  <string name="ui_share_moment" formatted="false">"Share moment"</string>
+  <string name="ui_replay" formatted="false">"Replay"</string>
+  <string name="ui_share" formatted="false">"Share"</string>
+  <string name="ui_delete" formatted="false">"Delete"</string>
+  <string name="ui_delete_this_moment" formatted="false">"Delete this moment?"</string>
+  <string name="ui_cancel" formatted="false">"Cancel"</string>
+  <string name="ui_shared_moment" formatted="false">"Shared moment"</string>
+  <string name="ui_choose_the_source_video_for_this_scene" formatted="false">"Choose the source video for this scene."</string>
+  <string name="ui_select_source_file" formatted="false">"Select source file"</string>
+  <string name="ui_couldn_t_export_this_range_to_mp4_check" formatted="false">"Couldn’t export this range to MP4. Check the format and connection to the source. (%1$s)"</string>
+  <string name="ui_this_device_can_t_start_the_video_converter" formatted="false">"This device can’t start the video converter."</string>
+  <string name="ui_couldn_t_save_check_the_source_connection_and" formatted="false">"Couldn’t save. Check the source connection and available storage, then try again."</string>
+  <string name="ui_back" formatted="false">"Back"</string>
+  <string name="ui_trim_moment" formatted="false">"Trim moment"</string>
+  <string name="ui_save" formatted="false">"Save"</string>
+  <string name="ui_saving" formatted="false">"Saving"</string>
+  <string name="ui_pause_preview" formatted="false">"Pause preview"</string>
+  <string name="ui_play_selection" formatted="false">"Play selection"</string>
+  <string name="ui_replay_selection" formatted="false">"Replay selection"</string>
+  <string name="ui_start" formatted="false">"Start"</string>
+  <string name="ui_end" formatted="false">"End"</string>
+  <string name="ui_save_moment" formatted="false">"Save moment"</string>
+  <string name="ui_ok" formatted="false">"OK"</string>
+  <string name="ui_stop_saving" formatted="false">"Stop saving?"</string>
+  <string name="ui_stop_saving_2" formatted="false">"Stop saving"</string>
+  <string name="ui_continue_saving" formatted="false">"Continue saving"</string>
+  <string name="ui_moments" formatted="false">"Moments"</string>
+  <string name="ui_start_handle" formatted="false">"Start handle"</string>
+  <string name="ui_end_handle" formatted="false">"End handle"</string>
+  <string name="ui_forward_1_second" formatted="false">"Forward 1 second"</string>
+  <string name="ui_back_1_second" formatted="false">"Back 1 second"</string>
+  <string name="ui_supports_smb_upnp_dlna_ftp_ftps_sftp_webdav" formatted="false">"Supports SMB, UPnP/DLNA, FTP, FTPS, SFTP, WebDAV, and URLs"</string>
+  <string name="ui_discover_on_wi_fi" formatted="false">"Discover on Wi-Fi"</string>
+  <string name="ui_add_server_manually" formatted="false">"+ Add server manually"</string>
+  <string name="ui_browse_folders" formatted="false">"Browse folders"</string>
+  <string name="ui_scan" formatted="false">"Scan"</string>
+  <string name="ui_edit" formatted="false">"Edit"</string>
+  <string name="ui_network_videos" formatted="false">"Network videos (%1$s)"</string>
+  <string name="ui_searching" formatted="false">"Searching…"</string>
+  <string name="ui_search_again" formatted="false">"Search again"</string>
+  <string name="ui_scanning_wi_fi_for_smb_445_139_ftp" formatted="false">"Scanning Wi-Fi (%1$s) for SMB (445/139), FTP (21), NetBIOS, mDNS, and DLNA devices."</string>
+  <string name="ui_looking_for_nearby_nas_pc_ftp_and_dlna" formatted="false">"Looking for nearby NAS, PC, FTP, and DLNA devices…"</string>
+  <string name="ui_no_devices_found" formatted="false">"No devices found."</string>
+  <string name="ui_index_the_folders_and_videos_shared_by_this" formatted="false">"Index the folders and videos shared by this DLNA server."</string>
+  <string name="ui_open_ftp_folder" formatted="false">"Open FTP folder"</string>
+  <string name="ui_connect" formatted="false">"Connect"</string>
+  <string name="ui_reindex" formatted="false">"Reindex"</string>
+  <string name="ui_save_and_index" formatted="false">"Save and index"</string>
+  <string name="ui_allow_watchmong_to_look_up_posters_using_titles" formatted="false">"Allow Watchmong to look up posters using titles extracted from network file names. These may include titles of personal videos. Your choice applies to all registered folders. Change it in Settings → Lists."</string>
+  <string name="ui_add_posters_after_network_indexing" formatted="false">"Add posters after network indexing"</string>
+  <string name="ui_edit_network_server" formatted="false">"Edit network server"</string>
+  <string name="ui_add_network_server" formatted="false">"Add network server"</string>
+  <string name="ui_ssh_server_key_fingerprint_sha256" formatted="false">"SSH server key fingerprint (SHA256)"</string>
+  <string name="ui_enter_the_server_fingerprint_from_your_nas_settings" formatted="false">"Enter the server fingerprint from your NAS settings or administrator. If the key changes, verify the new fingerprint before editing."</string>
+  <string name="ui_display_name" formatted="false">"Display name"</string>
+  <string name="ui_stream_url_https" formatted="false">"Stream URL (https://…)"</string>
+  <string name="ui_ip_or_ddns_address" formatted="false">"IP or DDNS address"</string>
+  <string name="ui_port" formatted="false">"Port"</string>
+  <string name="ui_share_name" formatted="false">"Share name"</string>
+  <string name="ui_upnp_device_description_xml_url" formatted="false">"UPnP device description XML URL"</string>
+  <string name="ui_remote_path_e_g_video" formatted="false">"Remote path (e.g. /video)"</string>
+  <string name="ui_username_blank_for_anonymous" formatted="false">"Username (blank for anonymous)"</string>
+  <string name="ui_password" formatted="false">"Password"</string>
+  <string name="ui_ftp_passive_mode" formatted="false">"FTP passive mode"</string>
+  <string name="ui_ftp_active_mode" formatted="false">"FTP active mode"</string>
+  <string name="ui_encoding" formatted="false">"Encoding: %1$s"</string>
+  <string name="ui_general" formatted="false">"General"</string>
+  <string name="ui_theme" formatted="false">"Theme"</string>
+  <string name="ui_watchmong_view" formatted="false">"Watchmong view"</string>
+  <string name="ui_lists" formatted="false">"Lists"</string>
+  <string name="ui_video" formatted="false">"Video"</string>
+  <string name="ui_subtitles" formatted="false">"Subtitles"</string>
+  <string name="ui_downloads" formatted="false">"Downloads"</string>
+  <string name="ui_gestures" formatted="false">"Gestures"</string>
+  <string name="ui_labs" formatted="false">"Labs"</string>
+  <string name="ui_about" formatted="false">"About"</string>
+  <string name="ui_reset_to_defaults" formatted="false">"Reset to defaults"</string>
+  <string name="ui_view_on_home" formatted="false">"View on Home"</string>
+  <string name="ui_local_library" formatted="false">"Local library"</string>
+  <string name="ui_read_videos_from_the_folders_you_select_including" formatted="false">"Read videos from the folders you select, including their subfolders."</string>
+  <string name="ui_watchmong_account" formatted="false">"Watchmong account"</string>
+  <string name="ui_watchmong_account_2" formatted="false">"Watchmong account: %1$s"</string>
+  <string name="ui_sync_now" formatted="false">"Sync now"</string>
+  <string name="ui_unlink" formatted="false">"Unlink"</string>
+  <string name="ui_sign_in_to_watchmong" formatted="false">"Sign in to Watchmong"</string>
+  <string name="ui_watchmong_view_selected" formatted="false">"Watchmong view · %1$s selected"</string>
+  <string name="ui_selected_sections_appear_at_the_top_of_watchmong" formatted="false">"Selected sections appear at the top of Watchmong. Choose at least four."</string>
+  <string name="ui_loading_watchmong_data" formatted="false">"Loading Watchmong data…"</string>
+  <string name="ui_refresh_watchmong_now" formatted="false">"Refresh Watchmong now"</string>
+  <string name="ui_media_folders_selected_folders_only" formatted="false">"Media folders (selected folders only)"</string>
+  <string name="ui_no_video_folders_added" formatted="false">"No video folders added."</string>
+  <string name="ui_disconnect" formatted="false">"Disconnect"</string>
+  <string name="ui_automatic_lookup_sends_titles_extracted_from_file_names" formatted="false">"Automatic lookup sends titles extracted from file names to Watchmong to find posters and title information."</string>
+  <string name="ui_look_up_titles_using_local_file_names" formatted="false">"Look up titles using local file names"</string>
+  <string name="ui_clear_metadata_cache" formatted="false">"Clear metadata cache"</string>
+  <string name="ui_clear_viewing_history" formatted="false">"Clear viewing history"</string>
+  <string name="ui_playback_settings" formatted="false">"Playback settings"</string>
+  <string name="ui_automatically_play_the_next_episode" formatted="false">"Automatically play the next episode"</string>
+  <string name="ui_save_playback_position" formatted="false">"Save playback position"</string>
+  <string name="ui_switch_to_landscape_during_playback" formatted="false">"Switch to landscape during playback"</string>
+  <string name="ui_default_playback_speed" formatted="false">"Default playback speed"</string>
+  <string name="ui_default_video_fit" formatted="false">"Default video fit"</string>
+  <string name="ui_seek_backward_forward" formatted="false">"Seek backward / forward"</string>
+  <string name="ui_s" formatted="false">"%1$s s"</string>
+  <string name="ui_video_decoders_by_codec" formatted="false">"Video decoders by codec"</string>
+  <string name="ui_automatic_prefers_the_device_s_hardware_decoder" formatted="false">"Automatic prefers the device’s hardware decoder."</string>
+  <string name="ui_subtitle_sources_and_default_style" formatted="false">"Subtitle sources and default style"</string>
+  <string name="ui_search_device_for_subtitles" formatted="false">"Search device for subtitles"</string>
+  <string name="ui_search_network_smb_nas_for_subtitles" formatted="false">"Search network (SMB / NAS) for subtitles"</string>
+  <string name="ui_search_opensubtitles_online" formatted="false">"Search OpenSubtitles online"</string>
+  <string name="ui_add_a_subtitle_file_srt_smi" formatted="false">"+ Add a subtitle file (.srt / .smi)"</string>
+  <string name="ui_sign_out_of_opensubtitles" formatted="false">"Sign out of OpenSubtitles"</string>
+  <string name="ui_default_subtitle_size" formatted="false">"Default subtitle size"</string>
+  <string name="ui_default_subtitle_background" formatted="false">"Default subtitle background"</string>
+  <string name="ui_network_buffer_and_cache" formatted="false">"Network, buffer, and cache"</string>
+  <string name="ui_allow_cellular_data" formatted="false">"Allow cellular data"</string>
+  <string name="ui_connection_timeout" formatted="false">"Connection timeout"</string>
+  <string name="ui_buffer_size" formatted="false">"Buffer size"</string>
+  <string name="ui_cache_size" formatted="false">"Cache size"</string>
+  <string name="ui_add_network_server_smb_ftp_sftp_webdav_upnp" formatted="false">"+ Add network server (SMB, FTP, SFTP, WebDAV, UPnP)"</string>
+  <string name="ui_download_location" formatted="false">"Download location"</string>
+  <string name="ui_double_tap" formatted="false">"Double tap"</string>
+  <string name="ui_seek_s" formatted="false">"Seek · %1$s s"</string>
+  <string name="ui_swipe_up_or_down" formatted="false">"Swipe up or down"</string>
+  <string name="ui_brightness_and_volume" formatted="false">"Brightness and volume"</string>
+  <string name="ui_swipe_left_or_right" formatted="false">"Swipe left or right"</string>
+  <string name="ui_seek" formatted="false">"Seek"</string>
+  <string name="ui_long_press" formatted="false">"Long press"</string>
+  <string name="ui_playback_speed" formatted="false">"Playback speed"</string>
+  <string name="ui_video_enhancement_up_to_4k" formatted="false">"Video enhancement · up to 4K"</string>
+  <string name="ui_enhance_detail_in_supported_sdr_videos_at_up" formatted="false">"Enhance detail in supported SDR videos at up to 4K UHD. Check the status during playback."</string>
+  <string name="ui_email_2" formatted="false">"Email"</string>
+  <string name="ui_sign_in" formatted="false">"Sign in"</string>
+  <string name="ui_edit_server" formatted="false">"Edit server"</string>
+  <string name="ui_add_this_folder" formatted="false">"Add this folder"</string>
+  <string name="ui_server_browser" formatted="false">"Server browser"</string>
+  <string name="ui_upnp_dlna_server_media_folders" formatted="false">"UPnP/DLNA server media folders"</string>
+  <string name="ui_path" formatted="false">"Path: /%1$s"</string>
+  <string name="ui_parent_folder" formatted="false">"↑ Parent folder (..)"</string>
+  <string name="ui_browse_error" formatted="false">"Browse error"</string>
+  <string name="ui_this_folder_contains_no_visible_subfolders_or_videos" formatted="false">"This folder contains no visible subfolders or videos."</string>
+  <string name="ui_watchmong_poster" formatted="false">"Watchmong poster"</string>
+  <string name="ui_tv_series_episodes" formatted="false">"TV series · %1$s episodes"</string>
+  <string name="ui_folder" formatted="false">"Folder"</string>
+  <string name="ui_video_file" formatted="false">"Video file"</string>
+  <string name="ui_off" formatted="false">"Off"</string>
+  <string name="ui_preparing" formatted="false">"Preparing"</string>
+  <string name="ui_active" formatted="false">"Active"</string>
+  <string name="ui_unavailable_on_this_audio_output" formatted="false">"Unavailable on this audio output"</string>
+  <string name="ui_moments_trim_video" formatted="false">"Moments · trim video"</string>
+  <string name="ui_use_the_scissors_to_select_up_to_two" formatted="false">"Use the scissors to select up to two minutes, save as MP4, and share."</string>
+  <string name="ui_play_original_hdr" formatted="false">"Play original HDR"</string>
+  <string name="ui_play_hdr_on_compatible_displays_when_off_request" formatted="false">"Play HDR on compatible displays. When off, request SDR conversion from supported decoders."</string>
+  <string name="ui_play_360_videos" formatted="false">"Play 360° videos"</string>
+  <string name="ui_drag_to_look_around_in_equirectangular_videos" formatted="false">"Drag to look around in equirectangular videos."</string>
+  <string name="ui_playback_information_overlay" formatted="false">"Playback information overlay"</string>
+  <string name="ui_volume_boost_6_db" formatted="false">"Volume boost (+6 dB)"</string>
+  <string name="ui_volume_normalization" formatted="false">"Volume normalization"</string>
+  <string name="ui_cast_screen" formatted="false">"Cast screen"</string>
+  <string name="ui_couldn_t_open_cast_settings_use_cast_or" formatted="false">"Couldn’t open cast settings. Use Cast or Smart View in Quick Settings."</string>
+  <string name="ui_device_cast_settings" formatted="false">"Device cast settings"</string>
+  <string name="ui_couldn_t_open_google_home_check_that_the" formatted="false">"Couldn’t open Google Home. Check that the app is installed."</string>
+  <string name="ui_select_a_tv_to_start_mirroring_then_return" formatted="false">"Select a TV to start mirroring, then return to playback."</string>
+  <string name="ui_on_galaxy_devices_you_can_also_connect_using" formatted="false">"On Galaxy devices, you can also connect using Smart View in Quick Settings."</string>
+  <string name="ui_playback_position" formatted="false">"Playback position"</string>
+  <string name="ui_unlock_controls" formatted="false">"Unlock controls"</string>
+  <string name="ui_lock_controls" formatted="false">"Lock controls"</string>
+  <string name="ui_exit_full_screen" formatted="false">"Exit full screen"</string>
+  <string name="ui_full_screen" formatted="false">"Full screen"</string>
+  <string name="ui_audio_settings" formatted="false">"Audio settings"</string>
+  <string name="ui_subtitle_tracks" formatted="false">"Subtitle tracks"</string>
+  <string name="ui_video_settings" formatted="false">"Video settings"</string>
+  <string name="ui_title_information_and_synopsis" formatted="false">"Title information and synopsis"</string>
+  <string name="ui_more_settings" formatted="false">"More settings"</string>
+  <string name="ui_episodes_2" formatted="false">"Episodes"</string>
+  <string name="ui_turn_off_night_brightness" formatted="false">"Turn off night brightness"</string>
+  <string name="ui_night_brightness" formatted="false">"Night brightness"</string>
+  <string name="ui_unmute" formatted="false">"Unmute"</string>
+  <string name="ui_mute" formatted="false">"Mute"</string>
+  <string name="ui_aspect_ratio" formatted="false">"Aspect ratio · %1$s"</string>
+  <string name="ui_exit_full_view" formatted="false">"Exit full view"</string>
+  <string name="ui_full_view" formatted="false">"Full view"</string>
+  <string name="ui_previous_video" formatted="false">"Previous video"</string>
+  <string name="ui_back_seconds" formatted="false">"Back %1$s seconds"</string>
+  <string name="ui_pause" formatted="false">"Pause"</string>
+  <string name="ui_forward_seconds" formatted="false">"Forward %1$s seconds"</string>
+  <string name="ui_next_video" formatted="false">"Next video"</string>
+  <string name="ui_playback_speed_2" formatted="false">"Playback speed"</string>
+  <string name="ui_picture_in_picture_pip" formatted="false">"Picture-in-picture (PiP)"</string>
+  <string name="ui_embedded_subtitle_track" formatted="false">"Embedded subtitle track"</string>
+  <string name="ui_subtitle_track" formatted="false">"Subtitle track %1$s"</string>
+  <string name="ui_couldn_t_open_picture_in_picture_check_this" formatted="false">"Couldn’t open picture-in-picture. Check this app’s picture-in-picture permission."</string>
+  <string name="ui_no_biography_available" formatted="false">"No biography available."</string>
+  <string name="ui_more_on_watchmong" formatted="false">"More on Watchmong"</string>
+  <string name="ui_back_to_synopsis" formatted="false">"Back to synopsis"</string>
+  <string name="ui_favorite_3" formatted="false">"★ Favorite"</string>
+  <string name="ui_favorite_4" formatted="false">"☆ Favorite"</string>
+  <string name="ui_no_synopsis_available_2" formatted="false">"No synopsis available."</string>
+  <string name="ui_director_2" formatted="false">"Director"</string>
+  <string name="ui_cast_2" formatted="false">"Cast"</string>
+  <string name="ui_cast_3" formatted="false">"Cast"</string>
+  <string name="ui_more_about_this_title" formatted="false">"More about this title"</string>
+  <string name="ui_playback_error" formatted="false">"Playback error: %1$s"</string>
+  <string name="ui_video_scale" formatted="false">"Video scale %1$s%%"</string>
+  <string name="ui_volume" formatted="false">"Volume %1$s%%"</string>
+  <string name="ui_contrast" formatted="false">"Contrast %1$s%%"</string>
+  <string name="ui_contrast_adjustment_is_unavailable_for_this_video" formatted="false">"Contrast adjustment is unavailable for this video"</string>
+  <string name="ui_share_video" formatted="false">"Share video"</string>
+  <string name="ui_share_file" formatted="false">"Share file"</string>
+  <string name="ui_video_saved_to_movies_watchmong" formatted="false">"Video saved to Movies/Watchmong."</string>
+  <string name="ui_video_saved_to_the_selected_location" formatted="false">"Video saved to the selected location."</string>
+  <string name="ui_aspect_ratio_2" formatted="false">"Aspect ratio: %1$s"</string>
+  <string name="ui_video_enhancement_off" formatted="false">"Video enhancement off"</string>
+  <string name="ui_video_enhancement_active" formatted="false">"Video enhancement active"</string>
+  <string name="ui_video_enhancement_unavailable" formatted="false">"Video enhancement unavailable"</string>
+  <string name="ui_video_enhancement_failed_playing_original" formatted="false">"Video enhancement failed · playing original"</string>
+  <string name="ui_subtitle_timing_s" formatted="false">"Subtitle timing %1$s s"</string>
+  <string name="ui_select_external_subtitles_to_adjust_timing" formatted="false">"Select external subtitles to adjust timing"</string>
+  <string name="ui_reset" formatted="false">"Reset"</string>
+  <string name="ui_0_5_s" formatted="false">"−0.5 s"</string>
+  <string name="ui_0_1_s" formatted="false">"−0.1 s"</string>
+  <string name="ui_0_1_s_2" formatted="false">"+0.1 s"</string>
+  <string name="ui_0_5_s_2" formatted="false">"+0.5 s"</string>
+  <string name="ui_earlier_later" formatted="false">"− earlier · + later"</string>
+  <string name="ui_hdr_playback" formatted="false">"HDR playback"</string>
+  <string name="ui_360_playback" formatted="false">"360° playback"</string>
+  <string name="ui_4k_upscaler" formatted="false">"4K upscaler"</string>
+  <string name="ui_video_decoder" formatted="false">"Video decoder"</string>
+  <string name="ui_show_subtitles" formatted="false">"Show subtitles"</string>
+  <string name="ui_choose_subtitle_file" formatted="false">"Choose subtitle file"</string>
+  <string name="ui_volume_boost_nvolume_normalization" formatted="false">"Volume boost · %1$s\nVolume normalization · %2$s"</string>
+  <string name="ui_detected_audio" formatted="false">"Detected audio: %1$s"</string>
+  <string name="ui_standard_audio" formatted="false">"Standard audio"</string>
+  <string name="ui_hdmi_dolby_atmos_passthrough" formatted="false">"HDMI Dolby Atmos passthrough"</string>
+  <string name="ui_hdmi_dts_passthrough" formatted="false">"HDMI DTS passthrough"</string>
+  <string name="ui_cast_or_mirror" formatted="false">"Cast or mirror"</string>
+  <string name="ui_aspect_ratio_3" formatted="false">"Aspect ratio: %1$s"</string>
+  <string name="ui_switch" formatted="false">"Switch"</string>
+  <string name="ui_playback_speed_3" formatted="false">"Playback speed: %1$s×"</string>
+  <string name="ui_change_speed" formatted="false">"Change speed"</string>
+  <string name="ui_subtitle_settings_and_search" formatted="false">"Subtitle settings and search"</string>
+  <string name="ui_size" formatted="false">"Size"</string>
+  <string name="ui_background" formatted="false">"Background"</string>
+  <string name="ui_find_on_device" formatted="false">"Find on device"</string>
+  <string name="ui_choose_a_subtitle_file_srt_smi" formatted="false">"Choose a subtitle file (.srt / .smi)"</string>
+  <string name="ui_apply" formatted="false">"Apply"</string>
+  <string name="ui_language" formatted="false">"Language"</string>
+  <string name="ui_korean" formatted="false">"Korean"</string>
+  <string name="ui_korean_english" formatted="false">"Korean + English"</string>
+  <string name="ui_english" formatted="false">"English"</string>
+  <string name="ui_enter_a_movie_or_tv_title" formatted="false">"Enter a movie or TV title"</string>
+  <string name="ui_searching_2" formatted="false">"Searching"</string>
+  <string name="ui_search_by_title_id_or_name_language_and" formatted="false">"Search by title ID or name, language, and episode."</string>
+  <string name="ui_results_scroll_to_select" formatted="false">"%1$s results (scroll to select)"</string>
+  <string name="ui_applied" formatted="false">"Applied"</string>
+  <string name="ui_downloading" formatted="false">"Downloading"</string>
+  <string name="ui_download" formatted="false">"Download"</string>
+  <string name="ui_add_videos_to_your_library" formatted="false">"Add videos to your library"</string>
+  <string name="ui_choose_add_video_folder_in_settings_for_a" formatted="false">"Choose Add video folder in Settings. For a NAS or PC, use the Network menu."</string>
+  <string name="ui_example_showing_how_to_add_a_video_folder" formatted="false">"Example showing how to add a video folder from Home"</string>
+  <string name="ui_tap_the_video_for_playback_controls" formatted="false">"Tap the video for playback controls"</string>
+  <string name="ui_tap_once_to_show_the_controls_use_the" formatted="false">"Tap once to show the controls. Use the bottom center for playback and the upper right for subtitles and settings."</string>
+  <string name="ui_playback_controls_and_progress_bar_after_tapping_a" formatted="false">"Playback controls and progress bar after tapping a video"</string>
+  <string name="ui_choose_an_episode" formatted="false">"Choose an episode"</string>
+  <string name="ui_during_a_tv_series_tap_episodes_on_the" formatted="false">"During a TV series, tap Episodes on the right to see seasons, titles, and Watchmong synopses. Tap an episode in your library to play it."</string>
+  <string name="ui_season_and_episode_list_opening_from_the_right" formatted="false">"Season and episode list opening from the right"</string>
+  <string name="ui_continue_with_the_next_episode" formatted="false">"Continue with the next episode"</string>
+  <string name="ui_turn_on_automatically_play_the_next_episode_in" formatted="false">"Turn on Automatically play the next episode in Settings → Playback. When an episode ends, the next episode in your library plays."</string>
+  <string name="ui_playback_setting_and_the_transition_from_episode_1" formatted="false">"Playback setting and the transition from episode 1 to episode 2"</string>
+  <string name="ui_save_a_scene_to_watch_again" formatted="false">"Save a scene to watch again"</string>
+  <string name="ui_turn_on_moments_in_labs_and_tap_the" formatted="false">"Turn on Moments in Labs and tap the scissors during playback. Drag the green and red handles to select up to two minutes, preview, and save as MP4."</string>
+  <string name="ui_moments_setting_scissors_button_and_selected_range" formatted="false">"Moments setting, scissors button, and selected range"</string>
+  <string name="ui_open_from_your_gallery" formatted="false">"Open from your gallery"</string>
+  <string name="ui_share_a_video_from_gallery_or_use_open" formatted="false">"Share a video from Gallery or use Open with in your file manager, then choose %1$s."</string>
+  <string name="ui_choosing_the_player_from_the_share_sheet" formatted="false">"Choosing the player from the share sheet"</string>
+  <string name="ui_swipe_along_either_side" formatted="false">"Swipe along either side"</string>
+  <string name="ui_on_supported_videos_swipe_the_left_side_to" formatted="false">"On supported videos, swipe the left side to adjust contrast and the right side to change volume. Swipe up to increase or down to decrease."</string>
+  <string name="ui_a_finger_moving_along_the_sides_of_the" formatted="false">"A finger moving along the sides of the player"</string>
+  <string name="ui_pinch_to_zoom" formatted="false">"Pinch to zoom"</string>
+  <string name="ui_pinch_in_or_out_to_change_the_zoom" formatted="false">"Pinch in or out to change the zoom on a regular video. Use the fit button at the lower left to change the aspect ratio."</string>
+  <string name="ui_zooming_with_two_fingers" formatted="false">"Zooming with two fingers"</string>
+  <string name="ui_keep_watching_in_a_small_window" formatted="false">"Keep watching in a small window"</string>
+  <string name="ui_tap_pip_at_the_bottom_right_on_a" formatted="false">"Tap PiP at the bottom right. On a supported device, the video keeps playing while you use other apps."</string>
+  <string name="ui_pip_button_and_video_moving_into_a_small" formatted="false">"PiP button and video moving into a small window"</string>
+  <string name="ui_tutorial" formatted="false">"Tutorial · %1$s / %2$s"</string>
+  <string name="ui_skip" formatted="false">"Skip"</string>
+  <string name="ui_tutorial_step" formatted="false">"Tutorial step"</string>
+  <string name="ui_previous" formatted="false">"Previous"</string>
+  <string name="ui_get_started" formatted="false">"Get started"</string>
+  <string name="ui_next" formatted="false">"Next"</string>
+  <string name="ui_season_1" formatted="false">"Season 1"</string>
+  <string name="ui_episode_1_first_meeting" formatted="false">"Episode 1 · First meeting"</string>
+  <string name="ui_episode_2_a_new_path" formatted="false">"Episode 2 · A new path"</string>
+  <string name="ui_the_two_set_out_together_again" formatted="false">"The two set out together again."</string>
+  <string name="ui_play_the_next_episode_automatically" formatted="false">"Play the next episode automatically"</string>
+  <string name="ui_season_1_episode_2" formatted="false">"Season 1 · Episode 2 ▶"</string>
+  <string name="ui_season_1_episode_1" formatted="false">"Season 1 · Episode 1"</string>
+  <string name="ui_start_00_15_end_00_45_save_mp4" formatted="false">"Start 00:15     End 00:45     Save MP4"</string>
+  <string name="ui_subtitle_color" formatted="false">"Subtitle color · %1$s"</string>
+  <string name="ui_subtitle_color_2" formatted="false">"Subtitle color %1$s"</string>
+  <string name="ui_video_url" formatted="false">"Video URL"</string>
+  <string name="ui_series" formatted="false">"Series"</string>
+  <string name="ui_history" formatted="false">"History"</string>
+  <string name="ui_watch_later_2" formatted="false">"Watch later"</string>
+  <string name="ui_moments_2" formatted="false">"Moments (%1$s)"</string>
+  <string name="ui_tap_the_scissors_during_playback_to_save_a" formatted="false">"Tap the scissors during playback to save a scene."</string>
+  <string name="ui_favorites_2" formatted="false">"Favorites (%1$s)"</string>
+  <string name="ui_history_2" formatted="false">"History (%1$s)"</string>
+  <string name="ui_mmm_d_eee" formatted="false">"MMM d (EEE)"</string>
+  <string name="ui_watched" formatted="false">"Watched"</string>
+  <string name="ui_clear_viewing_history_2" formatted="false">"Clear viewing history"</string>
+  <string name="ui_watch_later_3" formatted="false">"Watch later (%1$s)"</string>
+  <string name="ui_my_videos_my_library" formatted="false">"My videos, my library"</string>
+  <string name="ui_visible_folders_2" formatted="false">"Visible folders · %1$s"</string>
+  <string name="ui_visible_folders_all_folders" formatted="false">"Visible folders · all folders"</string>
+  <string name="ui_theme_folders" formatted="false">"Theme folders"</string>
+  <string name="ui_all_folders" formatted="false">"All folders"</string>
+  <string name="ui_folder_missing_from_the_current_library" formatted="false">"Folder missing from the current library"</string>
+  <string name="ui_scan_videos_on_your_device_or_network_to" formatted="false">"Scan videos on your device or network to choose folders."</string>
+  <string name="ui_selected" formatted="false">"Selected"</string>
+  <string name="ui_enlarge_preview" formatted="false">"Enlarge %1$s preview"</string>
+  <string name="ui_preview" formatted="false">"%1$s preview"</string>
+  <string name="ui_continue_watching_3" formatted="false">"Continue watching"</string>
+  <string name="ui_recently_added_2" formatted="false">"Recently added"</string>
+  <string name="ui_library_titles" formatted="false">"Library titles"</string>
+  <string name="ui_screen_preview" formatted="false">"%1$s screen preview"</string>
+  <string name="ui_christmas_theater" formatted="false">"Christmas theater"</string>
+  <string name="ui_no_videos_found_on_this_device" formatted="false">"No videos found on this device."</string>
+  <string name="ui_no_favorite_videos_yet" formatted="false">"No favorite videos yet."</string>
+  <string name="ui_from_the_beginning" formatted="false">"From the beginning"</string>
+  <string name="ui_left" formatted="false">"%1$s left"</string>
+  <string name="ui_less_than_a_minute_left" formatted="false">"Less than a minute left"</string>
+  <string name="ui_my_watchlist" formatted="false">"My watchlist"</string>
+  <string name="ui_titles_3" formatted="false">"%1$s titles"</string>
+  <string name="ui_explore_titles_2" formatted="false">"Explore titles"</string>
+  <string name="ui_close_title_details" formatted="false">"Close title details"</string>
+  <string name="ui_continue_watching_from_your_library" formatted="false">"Continue watching from your library"</string>
+  <string name="ui_change_filter" formatted="false">"Change filter"</string>
+  <string name="ui_playback_options" formatted="false">"Playback options"</string>
+  <string name="ui_view_on_watchmong" formatted="false">"View on Watchmong"</string>
+  <string name="ui_title_details_reviews_and_streaming_services" formatted="false">"Title details, reviews, and streaming services"</string>
+  <string name="ui_open" formatted="false">"Open ›"</string>
+  <string name="ui_view_all_2" formatted="false">"View all"</string>
+  <string name="ui_watchmong_tv" formatted="false">"Watchmong TV"</string>
+  <string name="ui_sources" formatted="false">"Sources"</string>
+  <string name="ui_back_2" formatted="false">"‹ Back"</string>
+  <string name="ui_watchmong_2" formatted="false">"Watchmong · %1$s"</string>
+  <string name="ui_choose_a_video_or_connect_your_nas" formatted="false">"Choose a video or connect your NAS"</string>
+  <string name="ui_open_library_or_sources_on_the_left_to" formatted="false">"Open Library or Sources on the left to add videos."</string>
+  <string name="ui_play_3" formatted="false">"▶ Play"</string>
+  <string name="ui_connect_a_source" formatted="false">"Connect a source"</string>
+  <string name="ui_details" formatted="false">"Details"</string>
+  <string name="ui_video_file_or_youtube_url" formatted="false">"Video file or YouTube URL"</string>
+  <string name="ui_couldn_t_open_the_youtube_link" formatted="false">"Couldn’t open the YouTube link."</string>
+  <string name="ui_save_offline_in_youtube" formatted="false">"Save offline in YouTube"</string>
+  <string name="ui_couldn_t_open_youtube_studio" formatted="false">"Couldn’t open YouTube Studio."</string>
+  <string name="ui_save_my_video_youtube_studio" formatted="false">"Save my video · YouTube Studio"</string>
+  <string name="ui_use_youtube_s_download_feature_for_offline_viewing" formatted="false">"Use YouTube’s download feature for offline viewing. For your own uploads, save the file from Content in YouTube Studio."</string>
+  <string name="ui_download_started" formatted="false">"Download started."</string>
+  <string name="ui_couldn_t_start_download" formatted="false">"Couldn’t start download."</string>
+  <string name="ui_download_file" formatted="false">"Download file"</string>
+  <string name="ui_open_in_youtube" formatted="false">"Open in YouTube"</string>
+  <string name="ui_my_watchmong_account" formatted="false">"My Watchmong account"</string>
+  <string name="ui_your_personal_information_is_available_only_when_you" formatted="false">"Your personal information is available only when you sign in to your own account."</string>
+  <string name="ui_sign_in_to_watchmong_2" formatted="false">"Sign in to Watchmong"</string>
+  <string name="ui_sign_in_to_your_watchmong_account_to_see" formatted="false">"Sign in to your Watchmong account to see your profile, premium status, points, check-ins, subscriptions, parties, activity, and notifications."</string>
+  <string name="ui_signed_in_account" formatted="false">"Signed-in account"</string>
+  <string name="ui_sign_out" formatted="false">"Sign out"</string>
+  <string name="ui_loading_your_account_from_watchmong_com" formatted="false">"Loading your account from watchmong.com…"</string>
+  <string name="ui_view_my_account_on_watchmong_com" formatted="false">"View my account on watchmong.com ↗"</string>
+  <string name="ui_1_profile" formatted="false">"1. Profile"</string>
+  <string name="ui_tier" formatted="false">"Tier: %1$s"</string>
+  <string name="ui_badges" formatted="false">"Badges: %1$s"</string>
+  <string name="ui_2_premium" formatted="false">"2. Premium"</string>
+  <string name="ui_premium_active_expires_days_left" formatted="false">"Premium active · expires %1$s (%2$s days left)"</string>
+  <string name="ui_expires_soon_renew_on_watchmong" formatted="false">"Expires soon · renew on Watchmong ↗"</string>
+  <string name="ui_basic_membership" formatted="false">"Basic membership"</string>
+  <string name="ui_3_points" formatted="false">"3. Points"</string>
+  <string name="ui_points_d_p" formatted="false">"Points: %,d P"</string>
+  <string name="ui_4_check_in" formatted="false">"4. Check-in"</string>
+  <string name="ui_today_days_in_a_row_days_this_month" formatted="false">"Today: %1$s · %2$s days in a row · %3$s/%4$s days this month"</string>
+  <string name="ui_complete" formatted="false">"Complete"</string>
+  <string name="ui_incomplete" formatted="false">"Incomplete"</string>
+  <string name="ui_5_streaming_subscriptions_monthly_total_d" formatted="false">"5. Streaming subscriptions (monthly total ₩%,d)"</string>
+  <string name="ui_no_subscriptions_registered" formatted="false">"No subscriptions registered."</string>
+  <string name="ui_d_month" formatted="false">"₩%,d/month"</string>
+  <string name="ui_billed_on_day_of_each_month_next_payment" formatted="false">"Billed on day %1$s of each month · next payment %2$s"</string>
+  <string name="ui_6_streaming_parties" formatted="false">"6. Streaming parties"</string>
+  <string name="ui_no_active_parties_or_listings" formatted="false">"No active parties or listings."</string>
+  <string name="ui_7_my_activity" formatted="false">"7. My activity"</string>
+  <string name="ui_posts_comments" formatted="false">"%1$s posts · %2$s comments"</string>
+  <string name="ui_my_reviews" formatted="false">"My reviews"</string>
+  <string name="ui_my_posts" formatted="false">"My posts"</string>
+  <string name="ui_8_notifications" formatted="false">"8. Notifications"</string>
+  <string name="ui_unread_messages_unread_notifications_total" formatted="false">"%1$s unread messages · %2$s unread notifications (%3$s total)"</string>
+  <string name="ui_points_leaderboard_anonymous_excludes_admins" formatted="false">"Points leaderboard (anonymous, excludes admins)"</string>
+  <string name="ui_rank_with_name" formatted="false">"#%1$s  %2$s"</string>
+  <string name="ui_couldn_t_open_the_title_url" formatted="false">"Couldn’t open the title URL."</string>
+  <string name="ui_couldn_t_open_the_watchmong_page" formatted="false">"Couldn’t open the Watchmong page."</string>
+  <string name="ui_open_in_browser" formatted="false">"Open in browser"</string>
+  <string name="ui_couldn_t_save_this_title_match" formatted="false">"Couldn’t save this title match."</string>
+  <string name="ui_title_or_watchmong_url" formatted="false">"Title or Watchmong URL"</string>
+  <string name="ui_loading" formatted="false">"Loading…"</string>
+  <string name="ui_enter_the_detail_url_of_a_watchmong_movie" formatted="false">"Enter the detail URL of a Watchmong movie or TV series."</string>
+  <string name="ui_no_matching_titles" formatted="false">"No matching titles."</string>
+  <string name="ui_link_url" formatted="false">"Link URL"</string>
+  <string name="ui_couldn_t_keep_access_to_the_selected_folder" formatted="false">"Couldn’t keep access to the selected folder."</string>
+  <string name="ui_couldn_t_disconnect_the_folder" formatted="false">"Couldn’t disconnect the folder."</string>
+  <string name="ui_couldn_t_read_the_file_share_it_again" formatted="false">"Couldn’t read the file. Share it again from the original app."</string>
+  <string name="ui_some_files_couldn_t_be_read" formatted="false">"Some files couldn’t be read."</string>
+  <string name="ui_enter_a_server_address" formatted="false">"Enter a server address."</string>
+  <string name="ui_couldn_t_save_the_network_connection" formatted="false">"Couldn’t save the network connection."</string>
+  <string name="ui_couldn_t_save_the_theme" formatted="false">"Couldn’t save the theme."</string>
+  <string name="ui_couldn_t_save_the_theme_folder" formatted="false">"Couldn’t save the theme folder."</string>
+  <string name="ui_refreshing_local_and_network_libraries" formatted="false">"Refreshing local and network libraries."</string>
+  <string name="ui_couldn_t_connect_to_watchmong" formatted="false">"Couldn’t connect to Watchmong."</string>
+  <string name="ui_saved_settings_for" formatted="false">"Saved settings for %1$s."</string>
+  <string name="ui_settings_reset_to_defaults" formatted="false">"Settings reset to defaults."</string>
+  <string name="ui_saved_network_server_not_found" formatted="false">"Saved network server not found."</string>
+  <string name="ui_couldn_t_browse_folder" formatted="false">"Couldn’t browse folder: %1$s"</string>
+  <string name="ui_tv_series" formatted="false">"TV series"</string>
+  <string name="ui_scanning" formatted="false">"Scanning…"</string>
+  <string name="ui_some_folders_are_inaccessible" formatted="false">"Some folders are inaccessible"</string>
+  <string name="ui_indexing_complete" formatted="false">"Indexing complete"</string>
+  <string name="ui_loaded_videos_from" formatted="false">"Loaded %2$s videos from %1$s."</string>
+  <string name="ui_save_failed" formatted="false">"Save failed"</string>
+  <string name="ui_couldn_t_save_scan_results_for" formatted="false">"Couldn’t save scan results for %1$s."</string>
+  <string name="ui_connection_failed" formatted="false">"Connection failed"</string>
+  <string name="ui_couldn_t_connect_to" formatted="false">"Couldn’t connect to %1$s: %2$s"</string>
+  <string name="ui_wi_fi_disconnected" formatted="false">"Wi-Fi disconnected"</string>
+  <string name="ui_no_watchmong_title_matches_this_file_name" formatted="false">"No Watchmong title matches this file name."</string>
+  <string name="ui_couldn_t_load_title_information_from_watchmong" formatted="false">"Couldn’t load title information from Watchmong."</string>
+  <string name="ui_title_metadata_cache_cleared" formatted="false">"Title metadata cache cleared."</string>
+  <string name="ui_viewing_history_cleared" formatted="false">"Viewing history cleared."</string>
+  <string name="ui_series_not_found_on_watchmong" formatted="false">"Series not found on Watchmong."</string>
+  <string name="ui_couldn_t_apply_subtitles" formatted="false">"Couldn’t apply subtitles: %1$s"</string>
+  <string name="ui_applied_2" formatted="false">"Applied %1$s (%2$s)"</string>
+  <string name="ui_couldn_t_read_subtitles" formatted="false">"Couldn’t read subtitles"</string>
+  <string name="ui_network_source_missing" formatted="false">"Network source missing"</string>
+  <string name="ui_subtitle_path_missing" formatted="false">"Subtitle path missing"</string>
+  <string name="ui_manually_selected" formatted="false">"Manually selected"</string>
+  <string name="ui_device_file" formatted="false">"Device file"</string>
+  <string name="ui_searching_for" formatted="false">"Searching for “%1$s” (%2$s)…"</string>
+  <string name="ui_no_results_for_try_an_english_title_or" formatted="false">"No results for “%1$s” (%2$s). Try an English title or a shorter search."</string>
+  <string name="ui_results_for" formatted="false">"%2$s results for “%1$s”"</string>
+  <string name="ui_search_error" formatted="false">"Search error"</string>
+  <string name="ui_downloading_2" formatted="false">"Downloading %1$s…"</string>
+  <string name="ui_signed_in_to_opensubtitles" formatted="false">"Signed in to OpenSubtitles."</string>
+  <string name="ui_sign_in_failed" formatted="false">"Sign-in failed: %1$s"</string>
+  <string name="ui_couldn_t_load_account_details" formatted="false">"Couldn’t load account details"</string>
+  <string name="ui_watchmong_account_linked" formatted="false">"Watchmong account linked."</string>
+  <string name="ui_watchmong_sign_in_failed" formatted="false">"Watchmong sign-in failed: %1$s"</string>
+  <string name="ui_watchmong_account_unlinked" formatted="false">"Watchmong account unlinked."</string>
+  <string name="ui_sync_failed" formatted="false">"Sync failed: %1$s"</string>
+  <string name="ui_signed_out_of_opensubtitles" formatted="false">"Signed out of OpenSubtitles"</string>
+  <string name="ui_watchmong_requires_browser_verification_the_app_couldn_t" formatted="false">"Watchmong requires browser verification. The app couldn’t load title information."</string>
+  <string name="ui_watchmong_redirected_the_api_request_to_its_mobile" formatted="false">"Watchmong redirected the API request to its mobile website."</string>
+  <string name="ui_watchmong_rejected_app_authentication_http_401" formatted="false">"Watchmong rejected app authentication (HTTP 401)."</string>
+  <string name="ui_watchmong_denied_access_http_403" formatted="false">"Watchmong denied access (HTTP 403)."</string>
+  <string name="ui_the_watchmong_api_response_wasn_t_json" formatted="false">"The Watchmong API response wasn’t JSON."</string>
+  <string name="ui_watchmong_s_request_limit_was_reached_try_again" formatted="false">"Watchmong’s request limit was reached. Try again later."</string>
+  <string name="ui_watchmong_returned_a_server_error" formatted="false">"Watchmong returned a server error."</string>
+  <string name="ui_watchmong_timed_out_refresh_to_try_again" formatted="false">"Watchmong timed out. Refresh to try again."</string>
+  <string name="ui_couldn_t_find_the_watchmong_server_check_your" formatted="false">"Couldn’t find the Watchmong server. Check your internet connection."</string>
+  <string name="ui_couldn_t_establish_a_secure_connection_to_watchmong" formatted="false">"Couldn’t establish a secure connection to Watchmong. Check your device date and internet connection."</string>
+  <string name="ui_couldn_t_load_data_from_watchmong_refresh_to" formatted="false">"Couldn’t load data from Watchmong. Refresh to try again."</string>
+  <string name="ui_new_on_streaming" formatted="false">"New on streaming"</string>
+  <string name="ui_watchmong_didn_t_return_the_title_search_results" formatted="false">"Watchmong didn’t return the title search results page."</string>
+  <string name="ui_trending_movies_2" formatted="false">"Trending movies"</string>
+  <string name="ui_trending_tv_2" formatted="false">"Trending TV"</string>
+  <string name="ui_now_playing_3" formatted="false">"Now playing"</string>
+  <string name="ui_coming_soon_2" formatted="false">"Coming soon"</string>
+  <string name="ui_korean_tv" formatted="false">"Korean TV"</string>
+  <string name="ui_top_rated_tv_2" formatted="false">"Top-rated TV"</string>
+  <string name="ui_popular_by_streaming_service_2" formatted="false">"Popular by streaming service"</string>
+  <string name="ui_member_reviews_2" formatted="false">"Member reviews"</string>
+  <string name="ui_announcements_2" formatted="false">"Announcements"</string>
+  <string name="ui_introductions_2" formatted="false">"Introductions"</string>
+  <string name="ui_general_discussion_2" formatted="false">"General discussion"</string>
+  <string name="ui_gallery_2" formatted="false">"Gallery"</string>
+  <string name="ui_questions_and_answers_2" formatted="false">"Questions and answers"</string>
+  <string name="ui_community" formatted="false">"Community"</string>
+  <string name="ui_rank_number" formatted="false">"#%1$s"</string>
+  <string name="ui_total" formatted="false">"Total: %1$s"</string>
+  <string name="ui_watchmong_website_returned_http" formatted="false">"Watchmong website returned HTTP %1$s"</string>
+  <string name="ui_couldn_t_connect_to_the_watchmong_website" formatted="false">"Couldn’t connect to the Watchmong website."</string>
+  <string name="ui_popular_in_korea" formatted="false">"Popular in Korea"</string>
+  <string name="ui_missing_smb_source_id" formatted="false">"Missing SMB source ID"</string>
+  <string name="ui_smb_source_not_found" formatted="false">"SMB source not found"</string>
+  <string name="ui_missing_smb_path" formatted="false">"Missing SMB path"</string>
+  <string name="ui_missing_smb_share_name" formatted="false">"Missing SMB share name"</string>
+  <string name="ui_smb_streaming_failed" formatted="false">"SMB streaming failed: %1$s"</string>
+  <string name="ui_missing_ftp_source" formatted="false">"Missing FTP source"</string>
+  <string name="ui_missing_ftp_path" formatted="false">"Missing FTP path"</string>
+  <string name="ui_check_the_ftp_server_type" formatted="false">"Check the FTP server type."</string>
+  <string name="ui_ftp_sign_in_failed" formatted="false">"FTP sign-in failed"</string>
+  <string name="ui_couldn_t_open_ftp_stream" formatted="false">"Couldn’t open FTP stream"</string>
+  <string name="ui_ftp_streaming_failed" formatted="false">"FTP streaming failed: %1$s"</string>
+  <string name="ui_missing_sftp_source" formatted="false">"Missing SFTP source"</string>
+  <string name="ui_missing_sftp_path" formatted="false">"Missing SFTP path"</string>
+  <string name="ui_sftp_streaming_failed" formatted="false">"SFTP streaming failed: %1$s"</string>
+  <string name="ui_urls_containing_login_credentials_can_t_be_used" formatted="false">"URLs containing login credentials can’t be used."</string>
+  <string name="ui_missing_webdav_source" formatted="false">"Missing WebDAV source"</string>
+  <string name="ui_check_the_webdav_server_type" formatted="false">"Check the WebDAV server type."</string>
+  <string name="ui_remove_login_credentials_from_the_url" formatted="false">"Remove login credentials from the URL."</string>
+  <string name="ui_choose_ftps_or_https_webdav_to_use_a" formatted="false">"Choose FTPS or HTTPS WebDAV to use a username and password."</string>
+  <string name="ui_edit_the_server_and_enter_the_ssh_key" formatted="false">"Edit the server and enter the SSH key fingerprint (SHA256) supplied by your NAS administrator."</string>
+  <string name="ui_check_the_sftp_server_type" formatted="false">"Check the SFTP server type."</string>
+  <string name="ui_edit_the_sftp_server_to_register_its_ssh" formatted="false">"Edit the SFTP server to register its SSH key fingerprint."</string>
+  <string name="ui_same_folder" formatted="false">"%1$s (same folder)"</string>
+  <string name="ui_no_readable_smb_shares" formatted="false">"No readable SMB shares."</string>
+  <string name="ui_couldn_t_list_ftp_folder" formatted="false">"Couldn’t list FTP folder (%1$s)"</string>
+  <string name="ui_url_stream" formatted="false">"URL stream · %1$s"</string>
+  <string name="ui_no_accessible_shares_on_nas_edit_the_server" formatted="false">"No accessible shares on NAS %1$s:%2$s. Edit the server to enter your NAS username, password, and share name."</string>
+  <string name="ui_port_is_for_upnp_dlna_edit_the_server" formatted="false">"Port %1$s is for UPnP/DLNA. Edit the server to select UPnP/DLNA or use SMB port 445."</string>
+  <string name="ui_share_not_found_check_its_name_in_edit" formatted="false">"Share “%1$s” not found. Check its name in Edit server."</string>
+  <string name="ui_sign_in_failed_check_the_nas_username_and" formatted="false">"Sign-in failed. Check the NAS username and password in Edit server."</string>
+  <string name="ui_smb_connection_refused_or_timed_out_check_port" formatted="false">"SMB connection refused or timed out (%1$s:%2$s). Check port 445, share name, credentials, and SMB version."</string>
+  <string name="ui_smb_browse_error" formatted="false">"SMB browse error (%1$s:%2$s/%3$s): %4$s"</string>
+  <string name="ui_couldn_t_read_the_ftp_folder_check_the" formatted="false">"Couldn’t read the FTP folder. Check the path and permissions."</string>
+  <string name="ui_webdav_connection_failed_http" formatted="false">"WebDAV connection failed (HTTP %1$s)"</string>
+  <string name="ui_this_upnp_device_has_no_contentdirectory_service" formatted="false">"This UPnP device has no ContentDirectory service."</string>
+  <string name="ui_missing_upnp_control_url" formatted="false">"Missing UPnP control URL."</string>
+  <string name="ui_invalid_upnp_control_url" formatted="false">"Invalid UPnP control URL."</string>
+  <string name="ui_upnp_dlna_server" formatted="false">"UPnP/DLNA server"</string>
+  <string name="ui_couldn_t_read_the_upnp_device_description_reconnect" formatted="false">"Couldn’t read the UPnP device description. Reconnect or check its XML URL."</string>
+  <string name="ui_the_upnp_server_returned_no_folder_listing" formatted="false">"The UPnP server returned no folder listing."</string>
+  <string name="ui_this_upnp_server_exposes_no_storage_folders_check" formatted="false">"This UPnP server exposes no storage folders. Check your NAS DLNA shares or connect with FTP or SMB."</string>
+  <string name="ui_music" formatted="false">"Music"</string>
+  <string name="ui_photos" formatted="false">"Photos"</string>
+  <string name="ui_recently_added_3" formatted="false">"Recently added"</string>
+  <string name="ui_all_videos" formatted="false">"All videos"</string>
+  <string name="ui_all_videos_2" formatted="false">"All videos"</string>
+  <string name="ui_all_videos_3" formatted="false">"All videos"</string>
+  <string name="ui_year" formatted="false">"Year"</string>
+  <string name="ui_playlists" formatted="false">"Playlists"</string>
+  <string name="ui_upnp_server_returned_http" formatted="false">"UPnP server returned HTTP %1$s"</string>
+  <string name="ui_upnp_response_exceeds_the_size_limit" formatted="false">"UPnP response exceeds the size limit."</string>
+  <string name="ui_video_folder" formatted="false">"Video folder"</string>
+  <string name="ui_video_2" formatted="false">"Video"</string>
+  <string name="ui_opensubtitles_changed_its_api_address_request_stopped" formatted="false">"OpenSubtitles changed its API address. Request stopped."</string>
+  <string name="ui_missing_opensubtitles_api_key" formatted="false">"Missing OpenSubtitles API key."</string>
+  <string name="ui_japanese" formatted="false">"Japanese"</string>
+  <string name="ui_other" formatted="false">"Other"</string>
+  <string name="ui_download_failed_http" formatted="false">"Download failed (HTTP %1$s)"</string>
+  <string name="ui_empty_subtitle_file" formatted="false">"Empty subtitle file"</string>
+  <string name="ui_invalid_api_key_or_opensubtitles_login_401" formatted="false">"Invalid API key or OpenSubtitles login (401)."</string>
+  <string name="ui_opensubtitles_denied_search_access_403" formatted="false">"OpenSubtitles denied search access (403)."</string>
+  <string name="ui_daily_download_limit_reached_check_your_sign_in" formatted="false">"Daily download limit reached. Check your sign-in in Settings (406)."</string>
+  <string name="ui_too_many_requests_try_again_later_429" formatted="false">"Too many requests. Try again later (429)."</string>
+  <string name="ui_opensubtitles_is_busy_try_again_later_503" formatted="false">"OpenSubtitles is busy. Try again later (503)."</string>
+  <string name="ui_opensubtitles_error_http" formatted="false">"OpenSubtitles error (HTTP %1$s)"</string>
+  <string name="ui_basic" formatted="false">"Basic"</string>
+  <string name="ui_joined" formatted="false">"Joined"</string>
+  <string name="ui_watchmong_authentication_failed_http" formatted="false">"Watchmong authentication failed (HTTP %1$s)."</string>
+  <string name="ui_watchmong_didn_t_send_a_sign_in_token" formatted="false">"Watchmong didn’t send a sign-in token."</string>
+  <string name="ui_couldn_t_confirm_watchmong_account_details" formatted="false">"Couldn’t confirm Watchmong account details."</string>
+  <string name="ui_watchmong_sync_failed_http" formatted="false">"Watchmong sync failed (HTTP %1$s)."</string>
+  <string name="ui_watchmong_didn_t_confirm_sync_completion" formatted="false">"Watchmong didn’t confirm sync completion."</string>
+  <string name="ui_synced_history_entries_with_watchmong" formatted="false">"Synced %1$s history entries with Watchmong."</string>
+  <string name="ui_administrator" formatted="false">"Administrator"</string>
+  <string name="ui_same_folder_as_video" formatted="false">"Same folder as video"</string>
+  <string name="ui_invalid_saved_credentials" formatted="false">"Invalid saved credentials"</string>
+  <string name="ui_the_device_credential_key_is_unavailable" formatted="false">"The device credential key is unavailable."</string>
+  <string name="ui_couldn_t_verify_the_requested_season" formatted="false">"Couldn’t verify the requested season."</string>
+  <string name="ui_smb_server" formatted="false">"SMB server (%1$s)"</string>
+  <string name="ui_response_on_port" formatted="false">"Response on port %1$s"</string>
+  <string name="ui_ftp_server" formatted="false">"FTP server (%1$s)"</string>
+  <string name="ui_response_on_port_21" formatted="false">"Response on port 21"</string>
+  <string name="ui_discovered_via_mdns" formatted="false">"Discovered via mDNS"</string>
+  <string name="ui_upnp_dlna_server_2" formatted="false">"UPnP/DLNA server (%1$s)"</string>
+  <string name="ui_video_folder_2" formatted="false">"Video folder"</string>
+  <string name="ui_this_device_2" formatted="false">"This device · "</string>
+  <string name="ui_this_device_open_file" formatted="false">"This device · Open file"</string>
+  <string name="ui_app_language" formatted="false">"App language"</string>
+  <string name="ui_party_price" formatted="false">"[%1$s] %2$s · ₩%3$s · %4$s %5$s"</string>
+  <string name="ui_duration_hours">"%1$dh %2$dmin"</string>
+  <string name="ui_duration_minutes">"%1$d min"</string>
+  <string name="ui_title_count">"Titles: %1$d"</string>
+  <string name="ui_audio_output">"HDMI passthrough · Chromecast · Labs"</string>
+  <string name="ui_hdmi_output">"HDMI passthrough"</string>
+  <string name="ui_chromecast_output">"Chromecast passthrough"</string>
+  <string name="ui_wireless_cast_title" formatted="false">"Wireless Devices &amp; Cast"</string>
+  <string name="ui_wireless_cast_rescan" formatted="false">"Rescan devices"</string>
+  <string name="ui_wireless_cast_devices_header" formatted="false">"Chromecast · DLNA TV"</string>
+  <string name="ui_wireless_cast_scanning" formatted="false">"Searching for Chromecast and DLNA TVs on Wi-Fi..."</string>
+  <string name="ui_wireless_cast_empty" formatted="false">"No wireless devices found. Check that your phone and TV/Chromecast are on the same Wi-Fi network, then refresh."</string>
+  <string name="ui_wireless_cast_connecting" formatted="false">"Connecting to wireless device..."</string>
+  <string name="ui_wireless_cast_connect" formatted="false">"Connect"</string>
+  <string name="ui_wireless_cast_connected" formatted="false">"Connected"</string>
+  <string name="ui_wireless_cast_disconnect" formatted="false">"Disconnect"</string>
+  <string name="ui_watchmong_cast_heading" formatted="false">"Cast"</string>
+  <string name="ui_library_edit_list" formatted="false">"Edit list"</string>
+  <string name="ui_library_done" formatted="false">"Done"</string>
+  <string name="ui_library_select_all" formatted="false">"Select all"</string>
+  <string name="ui_library_clear_selection" formatted="false">"Clear selection"</string>
+  <string name="ui_library_selected_count">"%1$d selected"</string>
+  <string name="ui_library_delete_selected" formatted="false">"Delete selected"</string>
+  <string name="ui_library_delete_all" formatted="false">"Delete all"</string>
+  <string name="ui_library_delete_item_title" formatted="false">"Remove from library?"</string>
+  <string name="ui_library_delete_item_message">"Remove ‘%1$s’ from your library list. The original file will not be deleted."</string>
+  <string name="ui_library_delete_many_title" formatted="false">"Remove selected items?"</string>
+  <string name="ui_library_delete_many_message">"Remove %1$d items from your library list. Original files will not be deleted."</string>
+  <string name="ui_library_delete_recent_title" formatted="false">"Clear recently added?"</string>
+  <string name="ui_library_delete_recent_message">"Remove %1$d recently added items from your library list. Original files will not be deleted."</string>
+  <string name="ui_library_restore_hidden">"Restore (%1$d)"</string>
+  <string name="ui_library_removed_banner">"Removed %1$d item(s) from library."</string>
+  <string name="ui_library_restored_banner" formatted="false">"Restored removed library items."</string>
+</resources>
